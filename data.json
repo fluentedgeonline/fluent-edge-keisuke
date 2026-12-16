@@ -1,8 +1,8 @@
 {
  "student": "Keisuke",
  "coach": "Pirka",
- "updated": "2026-12-03",
- "latestLesson": "P2 L7",
+ "updated": "2026-12-16",
+ "latestLesson": "P2 L9",
  "lessons": [
   {
    "code": "P1 L1",
@@ -942,6 +942,533 @@
      "said": "They may have a little bit different nature.",
      "better": "They may behave a little differently.",
      "why": "behave differently"
+    }
+   ]
+  },
+  {
+   "code": "P2 L8",
+   "title": "Answer Their Point First",
+   "date": "2026-12-11",
+   "expressions": [
+    {
+     "id": "e-p2-l8-get-something-off-your-chest",
+     "phrase": "get (something) off your chest",
+     "meaning": "finally say something you have been holding in",
+     "example": "\"When Pirka turns 20, she'll get 20 years of complaints off her chest.\"",
+     "situation": "For months a colleague has been taking credit for your lab's work. Today you finally told him how you feel. Describe what you did."
+    },
+    {
+     "id": "e-p2-l8-give-someone-grief",
+     "phrase": "give (someone) grief",
+     "meaning": "tease or criticize someone, often for a long time",
+     "example": "\"My friends gave me grief all semester for dropping that class.\"",
+     "situation": "After you fell asleep in a faculty meeting, your colleagues teased you about it for weeks. Describe what they did."
+    },
+    {
+     "id": "e-p2-l8-diligent",
+     "phrase": "diligent",
+     "meaning": "hardworking and careful (真面目)",
+     "example": "\"This year's third-year students are very diligent.\"",
+     "situation": "This year's students always submit on time and prepare for every class. Describe them in one word."
+    },
+    {
+     "id": "e-p2-l8-studious",
+     "phrase": "studious",
+     "meaning": "serious about studying",
+     "example": "\"She's very studious. She's always in the library.\"",
+     "situation": "A student spends every free hour in the library reading. Describe her."
+    },
+    {
+     "id": "e-p2-l8-an-elective",
+     "phrase": "an elective",
+     "meaning": "a class you choose; not required",
+     "example": "\"It was an elective, so I didn't need it to graduate.\"",
+     "situation": "Students can choose your wildlife pathology class, but it isn't required. What kind of class is it?"
+    },
+    {
+     "id": "e-p2-l8-spring-something-on-someone",
+     "phrase": "spring (something) on (someone)",
+     "meaning": "give someone something suddenly, with no warning",
+     "example": "\"Sorry to spring this debate on you.\"",
+     "situation": "At 9 a.m. your dean told you that you have to give a presentation at 10. Complain about it to a colleague."
+    },
+    {
+     "id": "e-p2-l8-her-brain-is-a-sponge",
+     "phrase": "(her brain is) a sponge",
+     "meaning": "she learns fast and soaks up everything",
+     "example": "\"My daughter's brain is a sponge.\"",
+     "situation": "Your daughter learns new English words every day without even trying. Describe her brain."
+    }
+   ],
+   "fixes": [
+    {
+     "id": "f-p2-l8-1",
+     "said": "I'm going to argue that in Japan, should not bring wolves back.",
+     "better": "I'm going to argue that Japan should not bring wolves back.",
+     "why": "Japan is the subject. No \"in."
+    },
+    {
+     "id": "f-p2-l8-2",
+     "said": "the Japanese wolf is subspecies of gray wolf",
+     "better": "the Japanese wolf is a subspecies of the gray wolf",
+     "why": "one subspecies: a. The whole species: the."
+    },
+    {
+     "id": "f-p2-l8-3",
+     "said": "Yellowstone is, you know, national park.",
+     "better": "Yellowstone is a national park.",
+     "why": "One park: a"
+    },
+    {
+     "id": "f-p2-l8-4",
+     "said": "the comparing Japanese nature and Yellowstone",
+     "better": "comparing Japan and Yellowstone",
+     "why": "No \"the\" before an -ing subject."
+    },
+    {
+     "id": "f-p2-l8-5",
+     "said": "I don't think the supervising online is not as the same as the supervising in person.",
+     "better": "I don't think supervising online is the same as supervising in person.",
+     "why": "No \"the\" before -ing. One \"not\" is enough."
+    },
+    {
+     "id": "f-p2-l8-6",
+     "said": "it's easy for me to expect I gotta be called",
+     "better": "I can always expect to be called on.",
+     "why": "call on = ask a student to answer"
+    },
+    {
+     "id": "f-p2-l8-7",
+     "said": "I had a part-time job in a cram school.",
+     "better": "I had a part-time job at a cram school.",
+     "why": "work at a place"
+    },
+    {
+     "id": "f-p2-l8-8",
+     "said": "So we should not mess the ecosystem again.",
+     "better": "We shouldn't mess with the ecosystem again.",
+     "why": "mess with = interfere. \"Don't mess with Mother Nature."
+    },
+    {
+     "id": "f-p2-l8-9",
+     "said": "So we have to thank our kindness.",
+     "better": "So we have to thank her for her kindness.",
+     "why": "thank a person for something"
+    },
+    {
+     "id": "f-p2-l8-10",
+     "said": "I'm teaching practical trainings.",
+     "better": "I'm teaching practical training.",
+     "why": "Training\" is uncountable."
+    },
+    {
+     "id": "f-p2-l8-11",
+     "said": "even if we don't have any horse necropsy case in a year",
+     "better": "even if we don't have any horse necropsy cases in a year",
+     "why": "any + plural"
+    },
+    {
+     "id": "f-p2-l8-12",
+     "said": "give a horse necropsy experiences to our students",
+     "better": "give our students horse necropsy experience",
+     "why": "Experience of doing something is uncountable."
+    },
+    {
+     "id": "f-p2-l8-13",
+     "said": "the wolves can hunt on deers",
+     "better": "wolves can hunt deer",
+     "why": "Deer\" is singular and plural. No \"on."
+    },
+    {
+     "id": "f-p2-l8-14",
+     "said": "You need a wolf pee.",
+     "better": "You need wolf pee.",
+     "why": "Uncountable, so no \"a."
+    },
+    {
+     "id": "f-p2-l8-15",
+     "said": "you have some troubles",
+     "better": "you've had some trouble",
+     "why": "Trouble\" is uncountable."
+    },
+    {
+     "id": "f-p2-l8-16",
+     "said": "natural, better pronunciations",
+     "better": "more natural pronunciation",
+     "why": "Pronunciation\" is uncountable."
+    },
+    {
+     "id": "f-p2-l8-17",
+     "said": "So I have to then rebuttal to that point.",
+     "better": "So I have to rebut that point.",
+     "why": "rebuttal = noun. rebut = verb. No \"to."
+    },
+    {
+     "id": "f-p2-l8-18",
+     "said": "Japanese wolf was extinct more than 100 years ago.",
+     "better": "The Japanese wolf went extinct more than 100 years ago.",
+     "why": "went extinct = the event. is extinct = the state now."
+    },
+    {
+     "id": "f-p2-l8-19",
+     "said": "Maybe I deny the fact.",
+     "better": "Maybe I denied the fact.",
+     "why": "It already happened: past tense."
+    },
+    {
+     "id": "f-p2-l8-20",
+     "said": "I see students crammed.",
+     "better": "Students cram.",
+     "why": "A habit: present tense."
+    },
+    {
+     "id": "f-p2-l8-21",
+     "said": "So we're going to have more strong bonds.",
+     "better": "So we build stronger bonds.",
+     "why": "short adjective + -er"
+    },
+    {
+     "id": "f-p2-l8-22",
+     "said": "my cat is now more than 20 years\" / \"when she becomes 20",
+     "better": "my cat is more than 20 years old\" / \"when she turns 20",
+     "why": "turn + an age"
+    },
+    {
+     "id": "f-p2-l8-23",
+     "said": "We have been joking with me and my wife.",
+     "better": "My wife and I always joke that...",
+     "why": "My wife and I\" is the subject."
+    },
+    {
+     "id": "f-p2-l8-24",
+     "said": "My wife mentioned, hey, your daughter say...",
+     "better": "My wife said, 'Your daughter just said...'",
+     "why": "For what someone said, use said or told me. Mentioned = said briefly in passing."
+    },
+    {
+     "id": "f-p2-l8-25",
+     "said": "we went to our home center",
+     "better": "we went to a home improvement store",
+     "why": "ホームセンター is Japanese English. A hardware store also works."
+    },
+    {
+     "id": "f-p2-l8-26",
+     "said": "If such kind of event happens, how should we do?",
+     "better": "If that happens, what should we do?",
+     "why": "どうする = what should we do?"
+    },
+    {
+     "id": "f-p2-l8-27",
+     "said": "I'm a little, like, not scary",
+     "better": "I'm not scared",
+     "why": "scary = makes others afraid. scared = you feel afraid."
+    },
+    {
+     "id": "f-p2-l8-28",
+     "said": "we do not have any wolf in nature",
+     "better": "there are no wolves in the wild",
+     "why": "in the wild = animals living free"
+    },
+    {
+     "id": "f-p2-l8-29",
+     "said": "So that can be used as a compensation.",
+     "better": "That can be used as a substitute.",
+     "why": "compensation = money for a loss. substitute = used instead."
+    },
+    {
+     "id": "f-p2-l8-30",
+     "said": "a clear borderline between human residential area and wildlife area",
+     "better": "a clear border between residential areas and wildlife areas",
+     "why": "borderline = almost (\"a borderline pass\")"
+    },
+    {
+     "id": "f-p2-l8-31",
+     "said": "I couldn't get the point where you mentioned in the second part.",
+     "better": "I didn't catch the second part.",
+     "why": "catch = hear and understand"
+    },
+    {
+     "id": "f-p2-l8-32",
+     "said": "I was not good at solving grammatical questions.",
+     "better": "I wasn't good at grammar questions.",
+     "why": "grammatical = correct. grammar questions = questions about grammar."
+    }
+   ]
+  },
+  {
+   "code": "P2 L9",
+   "title": "Who Has to Prove It?",
+   "date": "2026-12-16",
+   "expressions": [
+    {
+     "id": "e-p2-l9-the-burden-is-on-you-to-show-that",
+     "phrase": "The burden is on you to show that.",
+     "meaning": "use when they want a change, so they should prove it",
+     "example": "\"You want the change, so the burden is on you to show that.\"",
+     "situation": "A colleague says the faculty should change the whole exam system, but he gives no reasons. Put the burden back on him."
+    },
+    {
+     "id": "e-p2-l9-where-s-the-evidence-for-that",
+     "phrase": "Where's the evidence for that?",
+     "meaning": "use when they gave no proof at all",
+     "example": "\"Where's the evidence for that? Have grades dropped?\"",
+     "situation": "An owner says vaccines make dogs sick, but gives no proof. Ask for it."
+    },
+    {
+     "id": "e-p2-l9-that-s-an-assumption-not-evidence",
+     "phrase": "That's an assumption, not evidence.",
+     "meaning": "use when they are guessing and calling it fact",
+     "example": "\"Students who train overseas learn less? That's an assumption, not evidence.\"",
+     "situation": "A professor says students from big cities are lazier than students from the countryside. Answer him."
+    },
+    {
+     "id": "e-p2-l9-you-haven-t-shown-that-x-causes-y",
+     "phrase": "You haven't shown that X causes Y.",
+     "meaning": "use when two things happen together, but one may not cause the other",
+     "example": "\"You haven't shown that the quarter system causes cramming.\"",
+     "situation": "Someone says a cat food brand causes kidney disease because two of their cats ate it and got sick. Answer."
+    },
+    {
+     "id": "e-p2-l9-until-you-can-show-that-i-don-t-have-to-accept-it",
+     "phrase": "Until you can show that, I don't have to accept it.",
+     "meaning": "finish the point politely but firmly",
+     "example": "\"It's an interesting idea. Until you can show that, I don't have to accept it.\"",
+     "situation": "Someone keeps repeating a claim with no proof. Finish the point politely but firmly."
+    },
+    {
+     "id": "e-p2-l9-beyond-a-reasonable-doubt",
+     "phrase": "beyond a reasonable doubt",
+     "meaning": "the standard in a criminal court: almost certain",
+     "example": "\"The prosecution must prove guilt beyond a reasonable doubt.\"",
+     "situation": "Explain how sure a US criminal jury must be before it finds someone guilty."
+    },
+    {
+     "id": "e-p2-l9-a-preponderance-of-the-evidence",
+     "phrase": "a preponderance of the evidence",
+     "meaning": "the standard in a civil court: more likely than not",
+     "example": "\"In a civil case, you only need a preponderance of the evidence.\"",
+     "situation": "Explain the standard of proof in a US civil case."
+    },
+    {
+     "id": "e-p2-l9-a-theory-in-science",
+     "phrase": "a theory (in science)",
+     "meaning": "an explanation that has been tested and is widely accepted; in everyday English, just an idea",
+     "example": "\"Evolution isn't 'just a theory.' In science, a theory has been tested again and again.\"",
+     "situation": "A parent says evolution is \"just a theory,\" so it may not be true. Answer him."
+    },
+    {
+     "id": "e-p2-l9-go-off-on-a-tangent",
+     "phrase": "go off on a tangent",
+     "meaning": "start talking about something unrelated",
+     "example": "\"Sorry, I went off on a tangent. Back to the wolves.\"",
+     "situation": "In a budget meeting, you started talking about your cat. Apologize and get back on topic."
+    },
+    {
+     "id": "e-p2-l9-clingy",
+     "phrase": "clingy",
+     "meaning": "always wants to be close to you",
+     "example": "\"Pirka is very clingy. She jumps on my lap the moment I sit down.\"",
+     "situation": "Pirka follows you from room to room and jumps on your lap every time you sit down. Describe her."
+    }
+   ],
+   "fixes": [
+    {
+     "id": "f-p2-l9-1",
+     "said": "We rescued five cats in our school, in our campus.",
+     "better": "We rescued five cats on our campus.",
+     "why": "on campus"
+    },
+    {
+     "id": "f-p2-l9-2",
+     "said": "I was not convinced by the data presented on the paper.",
+     "better": "I wasn't convinced by the data presented in the paper.",
+     "why": "Words and data are in a paper."
+    },
+    {
+     "id": "f-p2-l9-3",
+     "said": "I reviewed one manuscript submitted to a paper.",
+     "better": "I reviewed a manuscript submitted to a journal.",
+     "why": "You submit a paper to a journal."
+    },
+    {
+     "id": "f-p2-l9-4",
+     "said": "as long as we provide better environment",
+     "better": "as long as we provide a better environment",
+     "why": "one environment: a"
+    },
+    {
+     "id": "f-p2-l9-5",
+     "said": "my daughter started talking to real Pirka",
+     "better": "my daughter started talking to the real Pirka",
+     "why": "the real one, not the app"
+    },
+    {
+     "id": "f-p2-l9-6",
+     "said": "spring a presentation of me",
+     "better": "spring a presentation on me",
+     "why": "spring something on someone"
+    },
+    {
+     "id": "f-p2-l9-7",
+     "said": "comparing Japanese situation and Yellowstone case",
+     "better": "comparing Japan's situation with the Yellowstone case",
+     "why": "compare A with B"
+    },
+    {
+     "id": "f-p2-l9-8",
+     "said": "Are you really female cat?",
+     "better": "Are you really a female cat?",
+     "why": "one cat: a"
+    },
+    {
+     "id": "f-p2-l9-9",
+     "said": "we could not go out from our parking space",
+     "better": "we couldn't get out of our parking space",
+     "why": "get out of a place"
+    },
+    {
+     "id": "f-p2-l9-10",
+     "said": "That's going to cause other damages.",
+     "better": "That's going to cause other damage.",
+     "why": "Damage\" is uncountable."
+    },
+    {
+     "id": "f-p2-l9-11",
+     "said": "Spraying water doesn't have any effects.",
+     "better": "Spraying water doesn't have any effect.",
+     "why": "have no effect / have any effect"
+    },
+    {
+     "id": "f-p2-l9-12",
+     "said": "most kanjis are technical terms",
+     "better": "most of the kanji are technical terms",
+     "why": "Kanji\" has no -s."
+    },
+    {
+     "id": "f-p2-l9-13",
+     "said": "explain this differences are meaningful",
+     "better": "show these differences are meaningful",
+     "why": "these + plural"
+    },
+    {
+     "id": "f-p2-l9-14",
+     "said": "Japan should not bring wolf back",
+     "better": "Japan should not bring wolves back",
+     "why": "Wolves in general: plural."
+    },
+    {
+     "id": "f-p2-l9-15",
+     "said": "Which took time a lot.",
+     "better": "Which took a lot of time.",
+     "why": "a lot of + noun"
+    },
+    {
+     "id": "f-p2-l9-16",
+     "said": "It was used to be a ski resort.",
+     "better": "It used to be a ski resort.",
+     "why": "used to + verb. No \"was."
+    },
+    {
+     "id": "f-p2-l9-17",
+     "said": "Japanese wolf was extinct more than 100 years.",
+     "better": "The Japanese wolf went extinct more than 100 years ago.",
+     "why": "Same as Lesson 8. went extinct = the event."
+    },
+    {
+     "id": "f-p2-l9-18",
+     "said": "the new ecosystem has been already established",
+     "better": "a new ecosystem has already been established",
+     "why": "has already been (\"already\" after has)"
+    },
+    {
+     "id": "f-p2-l9-19",
+     "said": "it's totally depend on people",
+     "better": "it totally depends on the person",
+     "why": "it + depends"
+    },
+    {
+     "id": "f-p2-l9-20",
+     "said": "until she maybe four or five months old",
+     "better": "until she was about four or five months old",
+     "why": "A sentence needs a verb."
+    },
+    {
+     "id": "f-p2-l9-21",
+     "said": "So far I just use the first one.",
+     "better": "So far I've only used the first one.",
+     "why": "so far = present perfect"
+    },
+    {
+     "id": "f-p2-l9-22",
+     "said": "No, no resist.",
+     "better": "No, she doesn't resist.",
+     "why": "she + doesn't + verb"
+    },
+    {
+     "id": "f-p2-l9-23",
+     "said": "So we should not avoid bringing animals from overseas.",
+     "better": "So we should avoid bringing animals from overseas.",
+     "why": "Not\" + \"avoid\" means the opposite."
+    },
+    {
+     "id": "f-p2-l9-24",
+     "said": "The car dealer mentioned, oh, you have to do some coating.",
+     "better": "The car dealer said I had to get undercoating.",
+     "why": "Third lesson in a row. For what someone said: said."
+    },
+    {
+     "id": "f-p2-l9-25",
+     "said": "I'm really glad to be asked such kind of important work.",
+     "better": "I'm really glad to be asked to do such important work.",
+     "why": "such + noun. Drop \"kind of."
+    },
+    {
+     "id": "f-p2-l9-26",
+     "said": "they spread salt a lot on the road so that everything gets dirty",
+     "better": "they spread a lot of salt on the roads, so everything gets dirty",
+     "why": "so that = purpose. so = result."
+    },
+    {
+     "id": "f-p2-l9-27",
+     "said": "we cannot bring them back to our nature",
+     "better": "we can't bring them back into the wild",
+     "why": "Same as Lesson 8: animals live in the wild."
+    },
+    {
+     "id": "f-p2-l9-28",
+     "said": "we should save the current existence to avoid it from being disrupted",
+     "better": "we should protect the current ecosystem and keep it from being disrupted",
+     "why": "keep (something) from (happening)"
+    },
+    {
+     "id": "f-p2-l9-29",
+     "said": "we cannot refer the Yellowstone case to Japan directly",
+     "better": "we can't apply the Yellowstone case directly to Japan",
+     "why": "apply a case to a new situation"
+    },
+    {
+     "id": "f-p2-l9-30",
+     "said": "the threshold to involve those patients to clinical tests",
+     "better": "the threshold to include those patients in clinical trials",
+     "why": "include in a trial"
+    },
+    {
+     "id": "f-p2-l9-31",
+     "said": "I don't think what kind of chemical they spread",
+     "better": "I don't know what kind of chemical they spread",
+     "why": "don't know + what/which"
+    },
+    {
+     "id": "f-p2-l9-32",
+     "said": "I want to pick up one cat.",
+     "better": "I'd like to adopt one.",
+     "why": "pick up = collect. adopt = take a pet home for good."
+    },
+    {
+     "id": "f-p2-l9-33",
+     "said": "Take a sleep.",
+     "better": "She takes a nap.",
+     "why": "take a nap"
     }
    ]
   }
