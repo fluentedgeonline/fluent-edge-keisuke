@@ -1,8 +1,8 @@
 {
  "student": "Keisuke",
  "coach": "Pirka",
- "updated": "2026-12-16",
- "latestLesson": "P2 L9",
+ "updated": "2026-12-21",
+ "latestLesson": "P2 L10",
  "lessons": [
   {
    "code": "P1 L1",
@@ -1469,6 +1469,341 @@
      "said": "Take a sleep.",
      "better": "She takes a nap.",
      "why": "take a nap"
+    }
+   ]
+  },
+  {
+   "code": "P2 L10",
+   "title": "Asking Like a Lawyer",
+   "date": "2026-12-18",
+   "expressions": [
+    {
+     "id": "e-p2-l10-isn-t-that-right",
+     "phrase": "..., isn't that right?",
+     "meaning": "a tag that turns any statement into a leading question",
+     "example": "\"You were in Bangkok that week, isn't that right?\"",
+     "situation": "A student says he finished his required training last month, but you know he was on vacation then. Turn that fact into a question that makes him confirm it."
+    },
+    {
+     "id": "e-p2-l10-a-leading-question-with-a-tag-weren-t-yo",
+     "phrase": "a leading question with a tag (..., weren't you? / ..., did they?)",
+     "meaning": "state the fact, then add a short tag so the other person has to say yes or no",
+     "example": "\"Nobody signed your form, did they?\"",
+     "situation": "You know nobody signed a student's attendance form. Don't say the fact yourself. Ask a question that makes the student admit it."
+    },
+    {
+     "id": "e-p2-l10-a-closed-question",
+     "phrase": "a closed question",
+     "meaning": "a question answered with yes, no, or one fact",
+     "example": "\"Was a vet with you?\"",
+     "situation": "A student claims a supervisor watched him work at another clinic. Ask one short question that can only be answered yes or no."
+    },
+    {
+     "id": "e-p2-l10-low-on-the-totem-pole",
+     "phrase": "low on the totem pole",
+     "meaning": "junior, with little power",
+     "example": "\"Seven years ago I was low on the totem pole, so nobody listened.\"",
+     "situation": "A colleague asks why you didn't change a bad rule when you first joined the faculty. You were the most junior person then. Explain."
+    },
+    {
+     "id": "e-p2-l10-the-onus-is-on-someone",
+     "phrase": "the onus is on (someone)",
+     "meaning": "it is their responsibility",
+     "example": "\"The rule is for accreditation, so the onus is on the faculty.\"",
+     "situation": "Students say it's the university's job, not theirs, to prove they completed their training. You agree. Say whose responsibility it is."
+    },
+    {
+     "id": "e-p2-l10-sycophantic",
+     "phrase": "sycophantic",
+     "meaning": "always praising and agreeing, to please you",
+     "example": "\"By default, ChatGPT is a bit sycophantic.\"",
+     "situation": "A colleague says the AI tool told him every one of his ideas was brilliant. Describe how the AI behaves."
+    },
+    {
+     "id": "e-p2-l10-tedious",
+     "phrase": "tedious",
+     "meaning": "slow, boring work",
+     "example": "\"AI can do the tedious paperwork for us.\"",
+     "situation": "Filling in the same report forms every month takes hours and nobody enjoys it. Describe that kind of work."
+    },
+    {
+     "id": "e-p2-l10-be-left-behind",
+     "phrase": "be left behind",
+     "meaning": "others move ahead and you don't",
+     "example": "\"If you don't keep up with AI, you'll be left behind.\"",
+     "situation": "Some colleagues refuse to learn any AI tools. Warn them what could happen."
+    }
+   ],
+   "fixes": [
+    {
+     "id": "f-p2-l10-1",
+     "said": "ChatGPT can go to a server in our campus",
+     "better": "ChatGPT can access a server on our campus",
+     "why": "on campus"
+    },
+    {
+     "id": "f-p2-l10-2",
+     "said": "it could navigate a virtual slides",
+     "better": "it could navigate virtual slides",
+     "why": "many slides: no \"a\""
+    },
+    {
+     "id": "f-p2-l10-3",
+     "said": "he's not veterinarian, he's a technician",
+     "better": "He's not a veterinarian. He's a technician.",
+     "why": "a + job"
+    },
+    {
+     "id": "f-p2-l10-4",
+     "said": "they brought their logbooks in necropsy rooms",
+     "better": "they brought their logbooks into the necropsy room",
+     "why": "moving inside: into"
+    },
+    {
+     "id": "f-p2-l10-5",
+     "said": "excited to how useful the AI is",
+     "better": "excited about how useful AI is",
+     "why": "excited about. AI in general: no \"the\""
+    },
+    {
+     "id": "f-p2-l10-6",
+     "said": "I allowed him to use the AI for his study",
+     "better": "I allowed him to use AI for his study",
+     "why": "AI in general: no \"the\""
+    },
+    {
+     "id": "f-p2-l10-7",
+     "said": "how to make effort on their own",
+     "better": "how to make an effort on their own",
+     "why": "make an effort"
+    },
+    {
+     "id": "f-p2-l10-8",
+     "said": "Very smart secretary.",
+     "better": "A very smart secretary.",
+     "why": "one secretary: a"
+    },
+    {
+     "id": "f-p2-l10-9",
+     "said": "same like grammars or same words selection",
+     "better": "the same grammar and the same word choice",
+     "why": "\"Grammar\" is uncountable. word choice"
+    },
+    {
+     "id": "f-p2-l10-10",
+     "said": "a senior faculty members",
+     "better": "senior faculty members",
+     "why": "many: no \"a\""
+    },
+    {
+     "id": "f-p2-l10-11",
+     "said": "tons of documentation work or like a paperwork",
+     "better": "tons of documentation and paperwork",
+     "why": "\"Paperwork\" is uncountable."
+    },
+    {
+     "id": "f-p2-l10-12",
+     "said": "we have to write so many content or like a bullet point",
+     "better": "we have to write a lot of content, or bullet points",
+     "why": "\"Content\" is uncountable: a lot of"
+    },
+    {
+     "id": "f-p2-l10-13",
+     "said": "double check if their diagnosis are correct",
+     "better": "double-check whether its diagnoses were correct",
+     "why": "one diagnosis, two diagnoses"
+    },
+    {
+     "id": "f-p2-l10-14",
+     "said": "the grammar are perfect",
+     "better": "the grammar is perfect",
+     "why": "grammar + is"
+    },
+    {
+     "id": "f-p2-l10-15",
+     "said": "Then I'm realized that...",
+     "better": "Then I realized that...",
+     "why": "past: realized. No \"I'm.\""
+    },
+    {
+     "id": "f-p2-l10-16",
+     "said": "recently ChatGPT has updated a little bit",
+     "better": "ChatGPT was updated recently",
+     "why": "Someone else updated it: was updated"
+    },
+    {
+     "id": "f-p2-l10-17",
+     "said": "It's great because I can't save my time a lot.",
+     "better": "It's great because I can save a lot of time.",
+     "why": "a lot of + noun"
+    },
+    {
+     "id": "f-p2-l10-18",
+     "said": "everybody subscribe for our plan",
+     "better": "everybody subscribes to a premium plan",
+     "why": "everybody + -s. subscribe to"
+    },
+    {
+     "id": "f-p2-l10-19",
+     "said": "she always say",
+     "better": "she always says",
+     "why": "she + -s"
+    },
+    {
+     "id": "f-p2-l10-20",
+     "said": "even though we recognize that issues for a long time, nobody tackle that issue, nobody has not yet tried",
+     "better": "even though we've recognized that issue for a long time, nobody has tried to resolve it",
+     "why": "for a long time = have/has. One \"not\" is enough."
+    },
+    {
+     "id": "f-p2-l10-21",
+     "said": "the senior faculty members decide the rule",
+     "better": "the senior faculty members decided on a rule",
+     "why": "It already happened: past tense."
+    },
+    {
+     "id": "f-p2-l10-22",
+     "said": "the English skills of students become lower and lower",
+     "better": "students' English skills have been getting worse and worse",
+     "why": "still happening: have been getting"
+    },
+    {
+     "id": "f-p2-l10-23",
+     "said": "AI sometimes too strict. Or sometimes too easy.",
+     "better": "AI is sometimes too strict, and sometimes too lenient.",
+     "why": "A sentence needs a verb. lenient = not strict enough"
+    },
+    {
+     "id": "f-p2-l10-24",
+     "said": "that requirement had not for graduation. But for accreditation.",
+     "better": "That requirement isn't for graduation. It's for accreditation.",
+     "why": "A sentence needs a verb."
+    },
+    {
+     "id": "f-p2-l10-25",
+     "said": "You haven't shown that the spraying of water stopped cat scratching.",
+     "better": "You haven't shown that spraying water stops cats from scratching.",
+     "why": "No \"the\" before -ing. stop (something) from -ing"
+    },
+    {
+     "id": "f-p2-l10-26",
+     "said": "Looks like good because...",
+     "better": "It looks good because...",
+     "why": "look + adjective. No \"like.\""
+    },
+    {
+     "id": "f-p2-l10-27",
+     "said": "it's scared because maybe our job is going to run away",
+     "better": "it's scary because our jobs might disappear",
+     "why": "scary = makes you afraid"
+    },
+    {
+     "id": "f-p2-l10-28",
+     "said": "it's a little worried about it",
+     "better": "I'm a little worried about it",
+     "why": "A person worries: I'm worried."
+    },
+    {
+     "id": "f-p2-l10-29",
+     "said": "GPT does not very clearly say something, like they always try to avoid being incorrect",
+     "better": "ChatGPT doesn't say things clearly. It always tries to avoid being wrong.",
+     "why": "AI is \"it,\" not \"they.\""
+    },
+    {
+     "id": "f-p2-l10-30",
+     "said": "Default ChatGPT is a super sequent",
+     "better": "By default, ChatGPT is very sycophantic.",
+     "why": "by default. sycophantic"
+    },
+    {
+     "id": "f-p2-l10-31",
+     "said": "They can work 24 hours without any holidays.",
+     "better": "It can work 24 hours a day without a day off.",
+     "why": "a holiday = a public holiday. A day off = a day you don't work."
+    },
+    {
+     "id": "f-p2-l10-32",
+     "said": "at that time I was young, so that I didn't have any power",
+     "better": "at that time I was young, so I didn't have any power",
+     "why": "so that = purpose. so = result"
+    },
+    {
+     "id": "f-p2-l10-33",
+     "said": "make much more effort to catch up with the technological improvement",
+     "better": "make much more effort to keep up with technological advances",
+     "why": "keep up = stay level. catch up = reach after you fall behind."
+    },
+    {
+     "id": "f-p2-l10-34",
+     "said": "a theory... has been proved again and again",
+     "better": "a theory... has been tested again and again",
+     "why": "Science tests a theory. \"Prove\" is for math."
+    },
+    {
+     "id": "f-p2-l10-35",
+     "said": "you cannot expect what the questions are going to be",
+     "better": "you can't predict what the witness will say",
+     "why": "predict = know before it happens"
+    },
+    {
+     "id": "f-p2-l10-36",
+     "said": "some faculty members do not want to speak with that issue",
+     "better": "some faculty members don't want to deal with that issue",
+     "why": "deal with a problem"
+    },
+    {
+     "id": "f-p2-l10-37",
+     "said": "they can spend the spare time for their research work",
+     "better": "they can spend the time they save on their research",
+     "why": "spend time on (something)"
+    },
+    {
+     "id": "f-p2-l10-38",
+     "said": "we can easily follow all students",
+     "better": "we can easily keep track of all the students",
+     "why": "keep track of = always know where things stand"
+    },
+    {
+     "id": "f-p2-l10-39",
+     "said": "you cannot get them out from the necropsy room",
+     "better": "you can't take them out of the necropsy room",
+     "why": "take (something) out of a room"
+    },
+    {
+     "id": "f-p2-l10-40",
+     "said": "I get more numbers of review reports",
+     "better": "I get more review reports",
+     "why": "more + noun"
+    },
+    {
+     "id": "f-p2-l10-41",
+     "said": "this statistic is not best",
+     "better": "this statistical method isn't the best one",
+     "why": "a statistic = one number"
+    },
+    {
+     "id": "f-p2-l10-42",
+     "said": "we usually do not much care about it",
+     "better": "we usually don't care much about it",
+     "why": "care much, not much care"
+    },
+    {
+     "id": "f-p2-l10-43",
+     "said": "He presented the slides... almost as it is.",
+     "better": "He presented the slides pretty much as is.",
+     "why": "そのまま = as is"
+    },
+    {
+     "id": "f-p2-l10-44",
+     "said": "the small letters, the many explanations",
+     "better": "small text and too much explanation",
+     "why": "On a slide: text, not letters."
+    },
+    {
+     "id": "f-p2-l10-45",
+     "said": "I'm sorry, what the meaning of that question?",
+     "better": "Sorry, what do you mean by that question?",
+     "why": "What do you mean by...?"
     }
    ]
   }
