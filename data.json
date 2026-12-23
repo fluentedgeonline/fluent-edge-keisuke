@@ -1,8 +1,8 @@
 {
  "student": "Keisuke",
  "coach": "Pirka",
- "updated": "2026-12-21",
- "latestLesson": "P2 L10",
+ "updated": "2026-12-23",
+ "latestLesson": "P2 L11",
  "lessons": [
   {
    "code": "P1 L1",
@@ -1005,7 +1005,7 @@
      "id": "f-p2-l8-1",
      "said": "I'm going to argue that in Japan, should not bring wolves back.",
      "better": "I'm going to argue that Japan should not bring wolves back.",
-     "why": "Japan is the subject. No \"in."
+     "why": "Japan is the subject. No \"in.\""
     },
     {
      "id": "f-p2-l8-2",
@@ -1047,7 +1047,7 @@
      "id": "f-p2-l8-8",
      "said": "So we should not mess the ecosystem again.",
      "better": "We shouldn't mess with the ecosystem again.",
-     "why": "mess with = interfere. \"Don't mess with Mother Nature."
+     "why": "mess with = interfere. \"Don't mess with Mother Nature.\""
     },
     {
      "id": "f-p2-l8-9",
@@ -1059,7 +1059,7 @@
      "id": "f-p2-l8-10",
      "said": "I'm teaching practical trainings.",
      "better": "I'm teaching practical training.",
-     "why": "Training\" is uncountable."
+     "why": "\"Training\" is uncountable."
     },
     {
      "id": "f-p2-l8-11",
@@ -1083,25 +1083,25 @@
      "id": "f-p2-l8-14",
      "said": "You need a wolf pee.",
      "better": "You need wolf pee.",
-     "why": "Uncountable, so no \"a."
+     "why": "Uncountable, so no \"a.\""
     },
     {
      "id": "f-p2-l8-15",
      "said": "you have some troubles",
      "better": "you've had some trouble",
-     "why": "Trouble\" is uncountable."
+     "why": "\"Trouble\" is uncountable."
     },
     {
      "id": "f-p2-l8-16",
      "said": "natural, better pronunciations",
      "better": "more natural pronunciation",
-     "why": "Pronunciation\" is uncountable."
+     "why": "\"Pronunciation\" is uncountable."
     },
     {
      "id": "f-p2-l8-17",
      "said": "So I have to then rebuttal to that point.",
      "better": "So I have to rebut that point.",
-     "why": "rebuttal = noun. rebut = verb. No \"to."
+     "why": "rebuttal = noun. rebut = verb. No \"to.\""
     },
     {
      "id": "f-p2-l8-18",
@@ -1137,7 +1137,7 @@
      "id": "f-p2-l8-23",
      "said": "We have been joking with me and my wife.",
      "better": "My wife and I always joke that...",
-     "why": "My wife and I\" is the subject."
+     "why": "\"My wife and I\" is the subject."
     },
     {
      "id": "f-p2-l8-24",
@@ -1330,7 +1330,7 @@
      "id": "f-p2-l9-10",
      "said": "That's going to cause other damages.",
      "better": "That's going to cause other damage.",
-     "why": "Damage\" is uncountable."
+     "why": "\"Damage\" is uncountable."
     },
     {
      "id": "f-p2-l9-11",
@@ -1342,7 +1342,7 @@
      "id": "f-p2-l9-12",
      "said": "most kanjis are technical terms",
      "better": "most of the kanji are technical terms",
-     "why": "Kanji\" has no -s."
+     "why": "\"Kanji\" has no -s."
     },
     {
      "id": "f-p2-l9-13",
@@ -1366,7 +1366,7 @@
      "id": "f-p2-l9-16",
      "said": "It was used to be a ski resort.",
      "better": "It used to be a ski resort.",
-     "why": "used to + verb. No \"was."
+     "why": "used to + verb. No \"was.\""
     },
     {
      "id": "f-p2-l9-17",
@@ -1408,7 +1408,7 @@
      "id": "f-p2-l9-23",
      "said": "So we should not avoid bringing animals from overseas.",
      "better": "So we should avoid bringing animals from overseas.",
-     "why": "Not\" + \"avoid\" means the opposite."
+     "why": "\"Not\" + \"avoid\" means the opposite."
     },
     {
      "id": "f-p2-l9-24",
@@ -1420,7 +1420,7 @@
      "id": "f-p2-l9-25",
      "said": "I'm really glad to be asked such kind of important work.",
      "better": "I'm really glad to be asked to do such important work.",
-     "why": "such + noun. Drop \"kind of."
+     "why": "such + noun. Drop \"kind of.\""
     },
     {
      "id": "f-p2-l9-26",
@@ -1804,6 +1804,462 @@
      "said": "I'm sorry, what the meaning of that question?",
      "better": "Sorry, what do you mean by that question?",
      "why": "What do you mean by...?"
+    }
+   ]
+  },
+  {
+   "code": "P2 L11",
+   "title": "Cross-Examination, Step by Step",
+   "date": "2026-12-23",
+   "expressions": [
+    {
+     "id": "e-p2-l11-heavy-is-the-head-that-wears-the-crown",
+     "phrase": "heavy is the head that wears the crown",
+     "meaning": "the leader carries the heaviest responsibility",
+     "example": "\"The dean decides everything. Heavy is the head that wears the crown.\"",
+     "situation": "A colleague says he'd love to be dean someday. You think the job is mostly stress and hard decisions. Answer with the expression about the crown."
+    },
+    {
+     "id": "e-p2-l11-the-low-man-on-the-totem-pole",
+     "phrase": "the low man on the totem pole",
+     "meaning": "the most junior person, with the least power",
+     "example": "\"When I joined the faculty, I was the low man on the totem pole.\"",
+     "situation": "You're telling a new assistant professor what your first year on the faculty was like, when nobody asked your opinion. Describe your position then."
+    },
+    {
+     "id": "e-p2-l11-the-mob-a-mobster",
+     "phrase": "the mob / a mobster",
+     "meaning": "an organized crime group, like the yakuza / one member of it",
+     "example": "\"He played a mobster in that movie.\"",
+     "situation": "Your daughter asks who the men in black suits are in an American movie you're watching. Explain who they are."
+    },
+    {
+     "id": "e-p2-l11-stipulate",
+     "phrase": "stipulate",
+     "meaning": "formally agree that a fact is true, so nobody has to prove it",
+     "example": "\"We'll stipulate that the student was in Thailand. Let's move on.\"",
+     "situation": "In a faculty hearing, everyone already agrees that the student went abroad last month. Tell the committee they can treat that fact as agreed."
+    },
+    {
+     "id": "e-p2-l11-lay-the-foundation",
+     "phrase": "lay the foundation",
+     "meaning": "set up the basic facts before your main point",
+     "example": "\"Before I make my proposal, let me lay the foundation.\"",
+     "situation": "Before you make your main point in a faculty meeting, you want to go through the background facts first. Tell the committee what you're doing."
+    },
+    {
+     "id": "e-p2-l11-dance-around-a-question",
+     "phrase": "dance around (a question)",
+     "meaning": "avoid answering a question directly",
+     "example": "\"He kept dancing around the question.\"",
+     "situation": "You asked a student three times whether he did the reading, and he kept talking about something else. Describe what he did."
+    },
+    {
+     "id": "e-p2-l11-does-it-are-you-tag-after-a-negative",
+     "phrase": "..., does it? / ..., are you? (tag after a negative)",
+     "meaning": "a negative statement takes a positive tag",
+     "example": "\"The form doesn't have a case number, does it?\"",
+     "situation": "You know a student's form has no supervisor's signature. Make him confirm it with a leading question."
+    },
+    {
+     "id": "e-p2-l11-you-only-verb-didn-t-you",
+     "phrase": "You only (verb)..., didn't you?",
+     "meaning": "put \"only\" before the verb in a leading question",
+     "example": "\"You only watched the necropsy, didn't you?\"",
+     "situation": "You believe a student just observed a procedure and didn't do it himself. Ask a leading question that makes him confirm it."
+    },
+    {
+     "id": "e-p2-l11-i-m-not-saying-i-m-saying",
+     "phrase": "I'm not saying ___. I'm saying ___.",
+     "meaning": "close an argument by drawing the line clearly",
+     "example": "\"I'm not saying never use AI. I'm saying build the skills first.\"",
+     "situation": "At the end of a faculty debate, someone thinks you want to ban phones in class completely. You only want them away during exams. Close your argument."
+    }
+   ],
+   "fixes": [
+    {
+     "id": "f-p2-l11-1",
+     "said": "[Nobody else came home, did they?] \"Well, yes, nobody came to my home.\"",
+     "better": "No, nobody came home.",
+     "why": "Answer with the fact: no one came, so \"no.\""
+    },
+    {
+     "id": "f-p2-l11-2",
+     "said": "[You've never seen your cat eat a cookie, have you?] \"Yeah, no, I didn't see.\"",
+     "better": "No, I haven't.",
+     "why": "Match the question: have you? → I have / I haven't."
+    },
+    {
+     "id": "f-p2-l11-3",
+     "said": "[There are cookie crumbs on your shirt, aren't there?] \"Looks like so.\"",
+     "better": "Looks like it.",
+     "why": "looks like it / seems so"
+    },
+    {
+     "id": "f-p2-l11-4",
+     "said": "positive and negative... she's a technician, isn't he?",
+     "better": "He's a technician, isn't he?",
+     "why": "The tag matches the subject: he... he."
+    },
+    {
+     "id": "f-p2-l11-5",
+     "said": "you are not in the any of the photos, aren't you?",
+     "better": "You're not in any of the photos, are you?",
+     "why": "Negative statement, positive tag. No \"the\" before \"any.\""
+    },
+    {
+     "id": "f-p2-l11-6",
+     "said": "you watched the necropsy only, didn't you?",
+     "better": "You only watched the necropsy, didn't you?",
+     "why": "\"Only\" goes before the verb."
+    },
+    {
+     "id": "f-p2-l11-7",
+     "said": "there's a one big common scientific company in our field",
+     "better": "there's one big scientific company in our field",
+     "why": "one, not \"a one\""
+    },
+    {
+     "id": "f-p2-l11-8",
+     "said": "There is a one database, like scientific database, PubMed",
+     "better": "There's one database, PubMed",
+     "why": "one, not \"a one\""
+    },
+    {
+     "id": "f-p2-l11-9",
+     "said": "I used to use the PubMed",
+     "better": "I used to use PubMed",
+     "why": "A name: no \"the\""
+    },
+    {
+     "id": "f-p2-l11-10",
+     "said": "I was low on that totem pole.",
+     "better": "I was low on the totem pole.",
+     "why": "the totem pole (fixed phrase)"
+    },
+    {
+     "id": "f-p2-l11-11",
+     "said": "if I'm on the top of the totem pole",
+     "better": "if I were at the top of the totem pole",
+     "why": "at the top. Imagined: were"
+    },
+    {
+     "id": "f-p2-l11-12",
+     "said": "that's just waste of time",
+     "better": "that's just a waste of time",
+     "why": "a waste of time"
+    },
+    {
+     "id": "f-p2-l11-13",
+     "said": "it's important skill",
+     "better": "it's an important skill",
+     "why": "one skill: an"
+    },
+    {
+     "id": "f-p2-l11-14",
+     "said": "Doesn't have case number, does it?",
+     "better": "It doesn't have a case number, does it?",
+     "why": "a subject, and a case number"
+    },
+    {
+     "id": "f-p2-l11-15",
+     "said": "So the necropsy was on Sunday, wasn't it?",
+     "better": "So the necropsy was on a Sunday, wasn't it?",
+     "why": "one Sunday last month: a Sunday"
+    },
+    {
+     "id": "f-p2-l11-16",
+     "said": "You reported you joined the pig necropsy in Thailand.",
+     "better": "You reported that you took part in a pig necropsy in Thailand.",
+     "why": "first mention: a"
+    },
+    {
+     "id": "f-p2-l11-17",
+     "said": "Inevitable to use AI for future.",
+     "better": "Students will have to use AI in the future.",
+     "why": "in the future"
+    },
+    {
+     "id": "f-p2-l11-18",
+     "said": "I have that story in a conference held last month.",
+     "better": "I heard that at a conference last month.",
+     "why": "at a conference. hear a story"
+    },
+    {
+     "id": "f-p2-l11-19",
+     "said": "this might be a good study material even for me",
+     "better": "this might be good study material even for me",
+     "why": "\"Material\" is uncountable: no \"a\"."
+    },
+    {
+     "id": "f-p2-l11-20",
+     "said": "I didn't check the content",
+     "better": "I didn't check the contents",
+     "why": "what's inside a jar or box: the contents"
+    },
+    {
+     "id": "f-p2-l11-21",
+     "said": "that cookies are not covered with chocolate",
+     "better": "those cookies aren't covered in chocolate",
+     "why": "those + plural. covered in"
+    },
+    {
+     "id": "f-p2-l11-22",
+     "said": "Cats can know when you are watching her.",
+     "better": "Cats know when you're watching them.",
+     "why": "cats (many) = them"
+    },
+    {
+     "id": "f-p2-l11-23",
+     "said": "the AI and calculator are both just tools",
+     "better": "AI and calculators are both just tools",
+     "why": "in general: no \"the,\" plural"
+    },
+    {
+     "id": "f-p2-l11-24",
+     "said": "However, calculator is just a calculation tool.",
+     "better": "However, a calculator is just a calculation tool.",
+     "why": "one calculator: a"
+    },
+    {
+     "id": "f-p2-l11-25",
+     "said": "most of companies",
+     "better": "most companies",
+     "why": "most + noun. No \"of.\""
+    },
+    {
+     "id": "f-p2-l11-26",
+     "said": "universities should ban AI, or report and presentation",
+     "better": "universities should ban AI for reports and presentations",
+     "why": "many reports: plural"
+    },
+    {
+     "id": "f-p2-l11-27",
+     "said": "to find literatures",
+     "better": "to find literature",
+     "why": "\"Literature\" is uncountable."
+    },
+    {
+     "id": "f-p2-l11-28",
+     "said": "the student have to think about the mechanisms",
+     "better": "the students have to think about the mechanisms",
+     "why": "many students + have"
+    },
+    {
+     "id": "f-p2-l11-29",
+     "said": "it's becomes warmer and warmer",
+     "better": "it's getting warmer and warmer",
+     "why": "change over time: getting warmer"
+    },
+    {
+     "id": "f-p2-l11-30",
+     "said": "I checked the thermometer which said that negative 10",
+     "better": "I checked the thermometer, which said it was minus ten",
+     "why": "A sentence needs a verb."
+    },
+    {
+     "id": "f-p2-l11-31",
+     "said": "I, you know, drive my car to the daycare",
+     "better": "I drove to daycare",
+     "why": "It happened Monday: past."
+    },
+    {
+     "id": "f-p2-l11-32",
+     "said": "While I was driving the car, I didn't wear gloves.",
+     "better": "I wasn't wearing gloves.",
+     "why": "background action: was/wasn't + -ing"
+    },
+    {
+     "id": "f-p2-l11-33",
+     "said": "I said, oh, I needed to wear gloves.",
+     "better": "I thought, 'I should have worn gloves.'",
+     "why": "regret = should have + past participle"
+    },
+    {
+     "id": "f-p2-l11-34",
+     "said": "somehow she's found Barbie anime on Netflix",
+     "better": "somehow she found a Barbie cartoon on Netflix",
+     "why": "a finished event: past"
+    },
+    {
+     "id": "f-p2-l11-35",
+     "said": "then she doesn't care",
+     "better": "she didn't care",
+     "why": "past story: past tense"
+    },
+    {
+     "id": "f-p2-l11-36",
+     "said": "A cat, our cat is also in the same place.",
+     "better": "Our cat was there too.",
+     "why": "past story: was. \"there too\""
+    },
+    {
+     "id": "f-p2-l11-37",
+     "said": "We are not sure what she does. While we were out.",
+     "better": "We don't know what she does while we're out.",
+     "why": "every time: present tense"
+    },
+    {
+     "id": "f-p2-l11-38",
+     "said": "otherwise they are not become great veterinarians",
+     "better": "otherwise they won't become great veterinarians",
+     "why": "future result: won't"
+    },
+    {
+     "id": "f-p2-l11-39",
+     "said": "if the company want our students",
+     "better": "if a company wants our graduates",
+     "why": "a company + wants"
+    },
+    {
+     "id": "f-p2-l11-40",
+     "said": "the line was drew",
+     "better": "the line was drawn",
+     "why": "draw, drew, drawn"
+    },
+    {
+     "id": "f-p2-l11-41",
+     "said": "that's why really easy for me to discuss",
+     "better": "that's why it was really easy for me to argue",
+     "why": "A sentence needs a subject and verb."
+    },
+    {
+     "id": "f-p2-l11-42",
+     "said": "when I walked like near students, they just hide it",
+     "better": "when I walked near them, they hid it",
+     "why": "hide, hid, hidden"
+    },
+    {
+     "id": "f-p2-l11-43",
+     "said": "Now I just focus on my work so that it's okay.",
+     "better": "Now I just focus on my work, so it's fine.",
+     "why": "so that = purpose. so = result (same as Lessons 9 and 10)"
+    },
+    {
+     "id": "f-p2-l11-44",
+     "said": "So that no academic studies have not have been published yet.",
+     "better": "So no academic studies have been published yet.",
+     "why": "so = result. One \"not\" is enough (same as Lesson 8)."
+    },
+    {
+     "id": "f-p2-l11-45",
+     "said": "So that the cross-examination should be much more very worthwhile.",
+     "better": "So cross-examination would be very worthwhile.",
+     "why": "one intensifier: very. so = result"
+    },
+    {
+     "id": "f-p2-l11-46",
+     "said": "my wife mentioned, oh, it's too fast for me to catch up",
+     "better": "my wife said, 'It's too fast for me to follow.'",
+     "why": "For what someone said: said. follow = understand as it goes"
+    },
+    {
+     "id": "f-p2-l11-47",
+     "said": "your report mentioned the supervisor's name is Dr. Than",
+     "better": "your report says the supervisor was Dr. Than",
+     "why": "A document says or states."
+    },
+    {
+     "id": "f-p2-l11-48",
+     "said": "So this is American anime",
+     "better": "This is an American cartoon",
+     "why": "anime = Japanese animation"
+    },
+    {
+     "id": "f-p2-l11-49",
+     "said": "Somehow Netflix introduced that anime to my daughter.",
+     "better": "Netflix recommended it to my daughter.",
+     "why": "An app recommends."
+    },
+    {
+     "id": "f-p2-l11-50",
+     "said": "the Barbie's character is totally fast",
+     "better": "the Barbie characters talk really fast",
+     "why": "The talking is fast, not the character."
+    },
+    {
+     "id": "f-p2-l11-51",
+     "said": "our aim is to foster veterinarians",
+     "better": "our aim is to train future veterinarians",
+     "why": "育成: train people, foster skills"
+    },
+    {
+     "id": "f-p2-l11-52",
+     "said": "The one reason is...",
+     "better": "The first reason is...",
+     "why": "first reason, second reason"
+    },
+    {
+     "id": "f-p2-l11-53",
+     "said": "we often say like, logic jump",
+     "better": "\"they jump to conclusions\" / \"a leap in logic\"",
+     "why": "ロジックジャンプ in English"
+    },
+    {
+     "id": "f-p2-l11-54",
+     "said": "try to set everyone on the same note, same page",
+     "better": "try to get everyone on the same page",
+     "why": "get everyone on the same page"
+    },
+    {
+     "id": "f-p2-l11-55",
+     "said": "So you don't need to ask for any other question",
+     "better": "So you don't need to ask any more questions",
+     "why": "ask a question (no \"for\")"
+    },
+    {
+     "id": "f-p2-l11-56",
+     "said": "it's inevitable to use AI",
+     "better": "AI is inevitable, so students should learn to use it",
+     "why": "\"X is inevitable\" is more natural."
+    },
+    {
+     "id": "f-p2-l11-57",
+     "said": "like one choose or choose",
+     "better": "either-or questions",
+     "why": "either-or = choose A or B"
+    },
+    {
+     "id": "f-p2-l11-58",
+     "said": "is that okay to ignore R",
+     "better": "is it okay to drop the R?",
+     "why": "is it okay to... drop a sound"
+    },
+    {
+     "id": "f-p2-l11-59",
+     "said": "I put some questions for that",
+     "better": "I set some questions on that",
+     "why": "set questions in a class or exam"
+    },
+    {
+     "id": "f-p2-l11-60",
+     "said": "I just put the comment, hey, this is a general AI.",
+     "better": "I wrote a comment: 'This is a general AI answer.'",
+     "why": "write a comment"
+    },
+    {
+     "id": "f-p2-l11-61",
+     "said": "You have to see the virtual slide yourself",
+     "better": "You have to look at the virtual slide yourself",
+     "why": "look at = on purpose"
+    },
+    {
+     "id": "f-p2-l11-62",
+     "said": "we can search with the letters",
+     "better": "we can search by keyword",
+     "why": "search by keyword"
+    },
+    {
+     "id": "f-p2-l11-63",
+     "said": "I don't usually do search any literature manually",
+     "better": "I don't usually search the literature manually",
+     "why": "search the literature"
+    },
+    {
+     "id": "f-p2-l11-64",
+     "said": "Good to me.",
+     "better": "That's fine for me.",
+     "why": "That's fine for me / That works for me."
     }
    ]
   }
