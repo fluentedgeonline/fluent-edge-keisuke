@@ -1,8 +1,8 @@
 {
  "student": "Keisuke",
  "coach": "Pirka",
- "updated": "2026-12-23",
- "latestLesson": "P2 L11",
+ "updated": "2026-12-25",
+ "latestLesson": "P2 L12",
  "lessons": [
   {
    "code": "P1 L1",
@@ -2260,6 +2260,469 @@
      "said": "Good to me.",
      "better": "That's fine for me.",
      "why": "That's fine for me / That works for me."
+    }
+   ]
+  },
+  {
+   "code": "P2 L12",
+   "title": "Answering the Panel",
+   "date": "2026-12-25",
+   "expressions": [
+    {
+     "id": "e-p2-l12-yes-that-s-true-but",
+     "phrase": "Yes, that's true. But...",
+     "meaning": "agree with a true fact, then protect your position",
+     "example": "\"Yes, that's true. But here AI only sorts the records.\"",
+     "situation": "A committee member says, \"Your new system means more work for the faculty, doesn't it?\" It's true. Agree, then protect your proposal."
+    },
+    {
+     "id": "e-p2-l12-that-s-true-and-that-s-exactly-why",
+     "phrase": "That's true, and that's exactly why...",
+     "meaning": "agree, then use their fact to support your side",
+     "example": "\"That's true, and that's exactly why it will work.\"",
+     "situation": "Someone says, \"Students already use Moodle every day, don't they?\" Agree, and turn it into a reason your plan will work."
+    },
+    {
+     "id": "e-p2-l12-yes-but-this-is-different-the-key-differ",
+     "phrase": "Yes, but this is different. The key difference is...",
+     "meaning": "agree, then show why the old case doesn't apply",
+     "example": "\"Yes, but this is different. The key difference is that nothing can get lost.\"",
+     "situation": "A colleague says, \"We tried paper logbooks before, and they failed, didn't they?\" Agree, then explain why your new system is different."
+    },
+    {
+     "id": "e-p2-l12-no-that-s-not-quite-right-actually",
+     "phrase": "No, that's not quite right. Actually...",
+     "meaning": "politely correct a wrong fact",
+     "example": "\"No, that's not quite right. Actually, most students are honest.\"",
+     "situation": "A panel member says, \"So you're saying students can't be trusted, aren't you?\" That's not what you mean. Correct him politely."
+    },
+    {
+     "id": "e-p2-l12-validation",
+     "phrase": "validation",
+     "meaning": "proof that something really happened, with no paper certificate needed",
+     "example": "\"Off-site necropsies need some kind of validation.\"",
+     "situation": "You want students to prove they really completed their training at a partner school, but you don't need a formal certificate. Name what you want."
+    },
+    {
+     "id": "e-p2-l12-can-t-see-the-forest-for-the-trees",
+     "phrase": "can't see the forest for the trees",
+     "meaning": "so focused on small details that you miss the big picture",
+     "example": "\"If I only think about grammar, I can't see the forest for the trees.\"",
+     "situation": "A committee spends an hour arguing about the font on a form and never discusses the real problem. Describe them."
+    },
+    {
+     "id": "e-p2-l12-set-the-parameters",
+     "phrase": "set the parameters",
+     "meaning": "set the limits for what something can do",
+     "example": "\"I set the parameters: academic sources only.\"",
+     "situation": "You tell ChatGPT to use only scientific journals and never forums. Describe what you did."
+    },
+    {
+     "id": "e-p2-l12-credible-incredible",
+     "phrase": "credible / incredible",
+     "meaning": "believable / amazing, hard to believe",
+     "example": "\"Two other papers confirm it, so the finding is credible.\"",
+     "situation": "A news story is confirmed by three reliable sources, so you believe it. Describe the story in one word."
+    },
+    {
+     "id": "e-p2-l12-a-caveat",
+     "phrase": "a caveat",
+     "meaning": "a small warning or condition added to a statement",
+     "example": "\"One caveat: this only applies to fifth-year students.\"",
+     "situation": "You agree to a new rule, but you want to add one small condition. Introduce the condition."
+    },
+    {
+     "id": "e-p2-l12-qualifying-exam-qe",
+     "phrase": "qualifying exam (QE)",
+     "meaning": "the exam a PhD student must pass to continue in the program",
+     "example": "\"I'm on the committee for a qualifying exam this afternoon.\"",
+     "situation": "Your colleague asks why you're busy this afternoon. You have to examine a PhD candidate. Explain."
+    }
+   ],
+   "fixes": [
+    {
+     "id": "f-p2-l12-1",
+     "said": "When I was in Yale",
+     "better": "When I was at Yale",
+     "why": "at a university"
+    },
+    {
+     "id": "f-p2-l12-2",
+     "said": "Heavy in the head that wears the crown.",
+     "better": "Heavy is the head that wears the crown.",
+     "why": "fixed expression"
+    },
+    {
+     "id": "f-p2-l12-3",
+     "said": "So the Eve said we have to confirm...",
+     "better": "EAEVE said we have to confirm...",
+     "why": "An organization's name: no \"the\"."
+    },
+    {
+     "id": "f-p2-l12-4",
+     "said": "we're going to have meeting with our partner university",
+     "better": "we're going to have a meeting with our partner university",
+     "why": "one meeting: a"
+    },
+    {
+     "id": "f-p2-l12-5",
+     "said": "LMS is not like open platform. It is closed platform.",
+     "better": "The LMS isn't an open platform. It's a closed platform.",
+     "why": "one platform: a / an"
+    },
+    {
+     "id": "f-p2-l12-6",
+     "said": "it won't be open to public",
+     "better": "it won't be open to the public",
+     "why": "the public"
+    },
+    {
+     "id": "f-p2-l12-7",
+     "said": "Only Hokkaido University account can access",
+     "better": "Only people with a Hokkaido University account can access it",
+     "why": "a + account. Who can access?"
+    },
+    {
+     "id": "f-p2-l12-8",
+     "said": "So the multiple languages are available",
+     "better": "So multiple languages are available",
+     "why": "in general: no \"the\""
+    },
+    {
+     "id": "f-p2-l12-9",
+     "said": "That most important part is whether you check that answer",
+     "better": "The most important part is whether you check the answer",
+     "why": "the most important"
+    },
+    {
+     "id": "f-p2-l12-10",
+     "said": "the ChatGPT thinks, okay, this information is...",
+     "better": "ChatGPT thinks...",
+     "why": "A name: no \"the\""
+    },
+    {
+     "id": "f-p2-l12-11",
+     "said": "I think I told you about the anime, the Ghost in the Shell",
+     "better": "I think I told you about Ghost in the Shell",
+     "why": "A title: use it as it is."
+    },
+    {
+     "id": "f-p2-l12-12",
+     "said": "I opened a multiple windows on my screen",
+     "better": "I open multiple windows on my screen",
+     "why": "many windows: no \"a\""
+    },
+    {
+     "id": "f-p2-l12-13",
+     "said": "you gave me handout and English review",
+     "better": "you gave me the handout and the English review",
+     "why": "the ones you know: the"
+    },
+    {
+     "id": "f-p2-l12-14",
+     "said": "ChatGPT can access to the elements through your browser",
+     "better": "ChatGPT can access the LMS through your browser",
+     "why": "access + thing. No \"to.\""
+    },
+    {
+     "id": "f-p2-l12-15",
+     "said": "by referring other papers",
+     "better": "by referring to other papers",
+     "why": "refer to"
+    },
+    {
+     "id": "f-p2-l12-16",
+     "said": "To refer only the literature or the website of scientific community",
+     "better": "To refer only to the literature and scientific websites",
+     "why": "refer to"
+    },
+    {
+     "id": "f-p2-l12-17",
+     "said": "they did not ask us to show those evidence",
+     "better": "they didn't ask us to show that evidence",
+     "why": "\"Evidence\" is uncountable."
+    },
+    {
+     "id": "f-p2-l12-18",
+     "said": "those informations can be taken to the next generation",
+     "better": "that information can be passed on to the next generation",
+     "why": "\"Information\" is uncountable."
+    },
+    {
+     "id": "f-p2-l12-19",
+     "said": "I really enjoyed trainings",
+     "better": "I really enjoyed the training",
+     "why": "\"Training\" is uncountable (same as Lesson 8)."
+    },
+    {
+     "id": "f-p2-l12-20",
+     "said": "they always wear business suit",
+     "better": "they always wear business suits",
+     "why": "many people, many suits"
+    },
+    {
+     "id": "f-p2-l12-21",
+     "said": "the faculty member requires validations for the off-site necropsy",
+     "better": "the faculty requires validation of off-site necropsies",
+     "why": "the faculty (the group). validation = uncountable here"
+    },
+    {
+     "id": "f-p2-l12-22",
+     "said": "we cannot keep track of every student activities",
+     "better": "we can't keep track of every student's activities",
+     "why": "every student's (possessive)"
+    },
+    {
+     "id": "f-p2-l12-23",
+     "said": "So we can easily check these student activity.",
+     "better": "So we can easily check these students' activities.",
+     "why": "these + plural"
+    },
+    {
+     "id": "f-p2-l12-24",
+     "said": "the characters are most of them are cyborg",
+     "better": "most of the characters are cyborgs",
+     "why": "most of the + plural"
+    },
+    {
+     "id": "f-p2-l12-25",
+     "said": "languages... are also one of the part of invention, like top 10 invention",
+     "better": "writing systems are also one of the top 10 inventions",
+     "why": "one of the + plural"
+    },
+    {
+     "id": "f-p2-l12-26",
+     "said": "I found that there are so many mistakes for like grammatical",
+     "better": "I noticed I make a lot of grammar mistakes",
+     "why": "grammatical = correct (same as Lesson 8)"
+    },
+    {
+     "id": "f-p2-l12-27",
+     "said": "so faculty members have to wear shirts or suits",
+     "better": "so faculty members had to wear shirts or suits",
+     "why": "at Yale, in the past: had to"
+    },
+    {
+     "id": "f-p2-l12-28",
+     "said": "but here in Japan nobody care",
+     "better": "but here in Japan nobody cares",
+     "why": "nobody + -s"
+    },
+    {
+     "id": "f-p2-l12-29",
+     "said": "[What's the lawyer doing?] \"Oh, the lawyer stipulated.\"",
+     "better": "The lawyer is stipulating.",
+     "why": "Match the question: is doing → is stipulating."
+    },
+    {
+     "id": "f-p2-l12-30",
+     "said": "the issue is whether we can check if all the students finish the necropsy requirement",
+     "better": "the issue is whether all the students have finished the necropsy requirement",
+     "why": "One \"whether\" is enough. No \"if.\""
+    },
+    {
+     "id": "f-p2-l12-31",
+     "said": "have not checked if all students did the like a meet the requirement",
+     "better": "haven't checked whether all students met the requirement",
+     "why": "meet, met, met"
+    },
+    {
+     "id": "f-p2-l12-32",
+     "said": "then students should submit the logbooks before graduation",
+     "better": "then students are supposed to submit the logbooks before graduation",
+     "why": "a rule people don't follow: are supposed to"
+    },
+    {
+     "id": "f-p2-l12-33",
+     "said": "In the drawer or somewhere or just thrown away.",
+     "better": "They leave them in a drawer, or they just throw them away.",
+     "why": "A sentence needs a verb."
+    },
+    {
+     "id": "f-p2-l12-34",
+     "said": "But we are kind of like, oh, phew, they didn't ask.",
+     "better": "We were like, 'Phew, they didn't ask.'",
+     "why": "past story: were"
+    },
+    {
+     "id": "f-p2-l12-35",
+     "said": "we don't need to worry about students lose their logbooks",
+     "better": "we don't need to worry about students losing their logbooks",
+     "why": "worry about + -ing"
+    },
+    {
+     "id": "f-p2-l12-36",
+     "said": "Like when they use AI 10 times, AI make mistakes five times.",
+     "better": "If students use AI ten times, it makes mistakes five times.",
+     "why": "AI + makes"
+    },
+    {
+     "id": "f-p2-l12-37",
+     "said": "ChatGPT always call me sensei",
+     "better": "ChatGPT always calls me sensei",
+     "why": "ChatGPT + calls"
+    },
+    {
+     "id": "f-p2-l12-38",
+     "said": "Already set the kind of research toolkit.",
+     "better": "I've already set up a kind of research toolkit.",
+     "why": "set up a tool. Up to now: I've"
+    },
+    {
+     "id": "f-p2-l12-39",
+     "said": "It's getting more accurate, and more better and better.",
+     "better": "It's getting more accurate, and better and better.",
+     "why": "better, not \"more better\""
+    },
+    {
+     "id": "f-p2-l12-40",
+     "said": "those necropsy classes are done when they are five-year students",
+     "better": "those necropsy classes happen when they're fifth-year students",
+     "why": "fifth-year student (you corrected it in the lesson)"
+    },
+    {
+     "id": "f-p2-l12-41",
+     "said": "So that they easy, the LMS is much easier for them to access",
+     "better": "So the LMS is much easier for them to access",
+     "why": "so that = purpose. so = result (fourth lesson in a row)"
+    },
+    {
+     "id": "f-p2-l12-42",
+     "said": "I'm always polite. So that, you know, ChatGPT run, how I talk.",
+     "better": "I'm always polite, so ChatGPT has learned how I talk.",
+     "why": "so = result"
+    },
+    {
+     "id": "f-p2-l12-43",
+     "said": "AI can handle a lot of tasks at the same time. But you can save tons of time.",
+     "better": "AI can handle a lot of tasks at the same time, so you can save tons of time.",
+     "why": "a result, not a contrast: so"
+    },
+    {
+     "id": "f-p2-l12-44",
+     "said": "No, because that is one of the requirements... so many like things that we have to.",
+     "better": "No, that's only one of the requirements. There are many criteria we have to meet.",
+     "why": "meet a requirement / criteria"
+    },
+    {
+     "id": "f-p2-l12-45",
+     "said": "dogs and cats can be mixed, it can be a one",
+     "better": "dogs and cats can count as one group",
+     "why": "count as one"
+    },
+    {
+     "id": "f-p2-l12-46",
+     "said": "I found this issue was already as one of the like topic discussion topic",
+     "better": "I found this issue is already on the agenda",
+     "why": "on the agenda = a meeting topic"
+    },
+    {
+     "id": "f-p2-l12-47",
+     "said": "I always check if they completed submissions. Within a week after necropsy.",
+     "better": "I always check that they've submitted them within a week of the necropsy.",
+     "why": "within a week of"
+    },
+    {
+     "id": "f-p2-l12-48",
+     "said": "Thailand might be available in that system",
+     "better": "Thai might be available in that system",
+     "why": "Thailand = country. Thai = language"
+    },
+    {
+     "id": "f-p2-l12-49",
+     "said": "The hardest answer was maybe AI thing",
+     "better": "The hardest one to answer was the AI question.",
+     "why": "the hardest one to answer"
+    },
+    {
+     "id": "f-p2-l12-50",
+     "said": "your safe check, your check is much more important",
+     "better": "your own check is much more important",
+     "why": "self-check / your own check"
+    },
+    {
+     "id": "f-p2-l12-51",
+     "said": "this information is more like incredible, I'm going to say believable",
+     "better": "this information is more credible",
+     "why": "credible = believable. incredible = amazing"
+    },
+    {
+     "id": "f-p2-l12-52",
+     "said": "It knows I'm a faculty member in the university",
+     "better": "It knows I'm a faculty member at the university",
+     "why": "work at a university"
+    },
+    {
+     "id": "f-p2-l12-53",
+     "said": "Oh, wow, SF, what fantastic.",
+     "better": "Wow, sci-fi. How fantastic!",
+     "why": "SF = Japanese English. How + adjective!"
+    },
+    {
+     "id": "f-p2-l12-54",
+     "said": "It's a future world.",
+     "better": "It's like living in the future.",
+     "why": "natural phrase"
+    },
+    {
+     "id": "f-p2-l12-55",
+     "said": "What about, like, steam system",
+     "better": "What about the steam engine?",
+     "why": "the name of the invention"
+    },
+    {
+     "id": "f-p2-l12-56",
+     "said": "It was easily. Just very evolution.",
+     "better": "It was a revolution.",
+     "why": "revolution = a huge change"
+    },
+    {
+     "id": "f-p2-l12-57",
+     "said": "we can give our thoughts, ideas or anything to other individuals",
+     "better": "we can pass on our thoughts and ideas to other people",
+     "why": "pass on knowledge"
+    },
+    {
+     "id": "f-p2-l12-58",
+     "said": "other animals cannot take over their experience to their descendants",
+     "better": "other animals can't pass their experience on to their descendants",
+     "why": "take over = take control. pass on = hand down"
+    },
+    {
+     "id": "f-p2-l12-59",
+     "said": "I was thinking what kind of topics should be good next time",
+     "better": "I was thinking about what topics would be good next time",
+     "why": "would be good"
+    },
+    {
+     "id": "f-p2-l12-60",
+     "said": "if I use wrong English... she might want some wrong English from me",
+     "better": "if I use wrong English, she might pick it up from me",
+     "why": "pick up = learn without trying"
+    },
+    {
+     "id": "f-p2-l12-61",
+     "said": "some, what, mischoices",
+     "better": "wrong word choices",
+     "why": "word choice"
+    },
+    {
+     "id": "f-p2-l12-62",
+     "said": "It's also was very helpful for me to change my mind.",
+     "better": "It was also very helpful for changing the way I think.",
+     "why": "change my mind = change my opinion"
+    },
+    {
+     "id": "f-p2-l12-63",
+     "said": "techniques that you got from your like a lawyer's experience",
+     "better": "techniques from your experience as a lawyer",
+     "why": "experience as a lawyer"
+    },
+    {
+     "id": "f-p2-l12-64",
+     "said": "I have a quality examination, QE, for a PhD candidate",
+     "better": "I have a qualifying exam (QE) for a PhD candidate",
+     "why": "qualifying exam"
     }
    ]
   }
