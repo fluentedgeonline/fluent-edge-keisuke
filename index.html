@@ -53,17 +53,18 @@
     display: flex; align-items: flex-end; gap: 12px;
     margin: 8px 0 16px;
   }
-  .pirka-box { flex: 0 0 auto; width: 118px; position: relative; }
+  .pirka-box { flex: 0 0 auto; width: 116px; position: relative; }
   .pirka {
-    width: 118px; display: block;
+    width: 116px; display: block;
     transform-origin: 50% 100%;
-    animation: breathe 3.6s ease-in-out infinite;
+    animation: breathe 5s ease-in-out infinite, settle 17s ease-in-out infinite;
     filter: drop-shadow(0 4px 6px rgba(0,0,0,0.12));
   }
-  .pirka.hop { animation: hop 0.7s ease-out 1, breathe 3.6s ease-in-out 0.7s infinite; }
-  .pirka.tilt { animation: tilt 0.9s ease-in-out 1, breathe 3.6s ease-in-out 0.9s infinite; }
+  .pirka.hop { animation: hop 0.7s ease-out 1; }
+  .pirka.tilt { animation: tilt 0.9s ease-in-out 1; }
   .pirka.think { animation: think 1.4s ease-in-out infinite; }
-  @keyframes breathe { 0%,100% { transform: scale(1,1); } 50% { transform: scale(1.015,1.035); } }
+  @keyframes breathe { 0%,100% { scale: 1 1; } 45% { scale: 1.004 1.012; } }
+  @keyframes settle { 0%,88%,100% { rotate: 0deg; translate: 0 0; } 91% { rotate: -1.2deg; translate: 0 -1px; } 95% { rotate: 0.6deg; translate: 0 0; } }
   @keyframes hop { 0% { transform: translateY(0); } 35% { transform: translateY(-16px) scale(1.03); } 60% { transform: translateY(0) scale(1.04,0.96); } 100% { transform: translateY(0); } }
   @keyframes tilt { 0%,100% { transform: rotate(0); } 30% { transform: rotate(-6deg); } 65% { transform: rotate(4deg); } }
   @keyframes think { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-3deg) translateY(-2px); } }
@@ -137,9 +138,10 @@
   .feedback.correct { background: var(--good-pale); border: 1px solid #c5dbbd; }
   .feedback.close { background: var(--close-pale); border: 1px solid #ecd7a2; }
   .feedback.not_yet { background: var(--miss-pale); border: 1px solid #ecc5bd; }
+  .feedback.good_alt { background: var(--good-pale); border: 1px solid #c5dbbd; }
   .feedback.info { background: var(--paper-dark); }
   .verdict { font-weight: 700; margin-bottom: 6px; }
-  .correct .verdict { color: var(--good); } .close .verdict { color: var(--close); } .not_yet .verdict { color: var(--miss); }
+  .correct .verdict, .good_alt .verdict { color: var(--good); } .close .verdict { color: var(--close); } .not_yet .verdict { color: var(--miss); }
   .fb-line { margin-top: 8px; }
   .fb-line b { display: block; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-soft); }
   .model { background: rgba(255,255,255,0.7); border-radius: 8px; padding: 8px 10px; margin-top: 3px; }
@@ -159,13 +161,13 @@
   .overlay { position: fixed; inset: 0; background: rgba(26,26,46,0.55); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 10; }
   .overlay.show { display: flex; }
   .modal { background: var(--card); border-radius: 18px; padding: 22px; max-width: 380px; width: 100%; text-align: center; }
-  .modal img { width: 110px; }
+  .modal img { width: 96px; }
   .modal h2 { font-family: 'Playfair Display', serif; margin: 6px 0; }
   .modal input { width: 100%; font: 16px 'DM Sans', sans-serif; padding: 12px; border: 1.5px solid var(--line); border-radius: 11px; margin: 12px 0; text-align: center; }
   .err { color: var(--miss); font-size: 0.9rem; min-height: 1.2em; }
 
   @media (max-width: 420px) {
-    .pirka-box, .pirka { width: 92px; }
+    .pirka-box, .pirka { width: 96px; }
     .wrap { padding: 12px 12px 40px; }
     .card { padding: 15px; }
   }
@@ -408,13 +410,15 @@ function renderItem() {
   $('dLesson').textContent = current.lesson;
   if (current.kind === 'expression') {
     $('dType').textContent = 'Expression';
+    const older = current.lesson.startsWith('P1');
     $('dBody').innerHTML = `<div class="prompt">${esc(current.situation)}</div>
-      <div class="ask">Say it with the right expression.</div>`;
-    $('dHints').innerHTML = `<button class="hint-btn" id="h1">Hint: meaning</button>
-      <button class="hint-btn" id="h2">Show the expression</button>`;
-    $('h1').onclick = () => { hintLevel = Math.max(hintLevel, 1); $('h1').disabled = true;
+      ${older ? `<div class="hint">From an earlier lesson. It means: <b>${esc(current.meaning)}</b></div>` : ''}
+      <div class="ask">Answer naturally. Try to use an expression from your lessons.</div>`;
+    $('dHints').innerHTML = (older ? '' : `<button class="hint-btn" id="h1">Hint: meaning</button>`) +
+      `<button class="hint-btn" id="h2">Show the expression</button>`;
+    if (!older) $('h1').onclick = () => { hintLevel = Math.max(hintLevel, 1); $('h1').disabled = true;
       $('dHintText').innerHTML += `<div class="hint">It means: <b>${esc(current.meaning)}</b></div>`; };
-    $('h2').onclick = () => { hintLevel = 2; $('h2').disabled = true; $('h1').disabled = true;
+    $('h2').onclick = () => { hintLevel = 2; $('h2').disabled = true; if ($('h1')) $('h1').disabled = true;
       $('dHintText').innerHTML += `<div class="hint">The expression: <b>${esc(current.phrase)}</b></div>`; };
     $('dAnswer').placeholder = 'Type your sentence here...';
   } else {
@@ -435,6 +439,8 @@ function record(result) {
   s.seen++;
   if (result === 'correct' && hintLevel < 2) {
     s.right++; s.box = Math.min(s.box + 1, INTERVALS.length - 1);
+  } else if (result === 'good_alt') {
+    s.box = Math.max(1, s.box);            // not a miss: back in a day or two
   } else if (result === 'correct' || result === 'close') {
     s.box = Math.max(1, s.box - 1);
   } else {
@@ -467,14 +473,16 @@ async function checkDrill() {
   let system, user;
   if (current.kind === 'expression') {
     system = PIRKA_VOICE + `
-Task: Keisuke was given a situation and had to respond using a target expression. Decide:
-- "correct": he used the target expression (or a fair variation: any tense, pronoun or word order change, e.g. "sorted it out" for "sort out") correctly and naturally for the situation. Small grammar slips elsewhere are fine; mention them in "fix".
-- "close": he got near it (wrong preposition, slightly wrong form, a similar but different expression, or right expression used a bit unnaturally).
-- "not_yet": he did not use the expression, or used it with the wrong meaning.
+Task: Keisuke was given a situation and asked to answer naturally, ideally with a target expression from his lessons. Natural, correct English is never wrong. Decide:
+- "correct": he used the target expression (or a fair variation: any tense, pronoun or word order change, e.g. "sorted it out" for "sort out") correctly and naturally. If the target is a sentence pattern (it contains "..."), judge the MOVE, not the exact words: if his answer does the same job (for example, concedes a point and then pivots), it is "correct" even with different wording.
+- "good_alt": he did not use the target, but his answer is natural, correct English that fits the situation well. Credit him warmly first. This is NOT a miss.
+- "close": he tried the target but the form is slightly off (wrong preposition, wrong word form), or his answer fits but has a real English error.
+- "not_yet": the answer misses the meaning of the situation, or the English is clearly wrong.
 JSON keys:
-"result": "correct" | "close" | "not_yet"
-"pirka": 1 or 2 short sentences in Pirka's voice reacting to his answer.
-"fix": his own sentence, corrected so it sounds natural (keep his idea; if already perfect, repeat it).
+"result": "correct" | "good_alt" | "close" | "not_yet"
+"pirka": 1 or 2 short sentences in Pirka's voice. For "good_alt", praise his answer, then invite him to try the upgrade.
+"fix": his own sentence, corrected so it sounds natural (keep his idea; if already perfect, repeat it exactly).
+"upgrade": his own idea rewritten using the target expression, one natural sentence. Give this for "good_alt", "close" and "not_yet", and for "correct" when he matched the move with different words. Otherwise "".
 "tip": one short, useful tip about the expression or his English, or "" if none needed.`;
     user = `Target expression: ${current.phrase}\nMeaning: ${current.meaning}\nExample: ${current.example}\nSituation given: ${current.situation}\nHints he used: ${['none', 'meaning', 'he saw the expression'][hintLevel]}\nKeisuke's answer: ${answer}`;
   } else {
@@ -492,19 +500,20 @@ JSON keys:
   }
   try {
     const r = await askClaude(system, user, 500);
-    const result = ['correct', 'close', 'not_yet'].includes(r.result) ? r.result : 'close';
+    const result = ['correct', 'good_alt', 'close', 'not_yet'].includes(r.result) ? r.result : 'close';
     record(result);
-    const label = { correct: 'Nice one!', close: 'Almost there', not_yet: 'Not yet. It will come back soon.' }[result];
+    const label = { correct: 'Nice one!', good_alt: 'Good English! Here\u2019s an upgrade', close: 'Almost there', not_yet: 'Not yet. It will come back soon.' }[result];
     const modelLine = current.kind === 'expression'
       ? `<div class="fb-line"><b>The expression</b><div class="model">${esc(current.phrase)}: ${esc(current.example)}</div></div>`
       : `<div class="fb-line"><b>Mark's version</b><div class="model">${esc(current.better)}</div></div>`;
     $('dFeedback').innerHTML = `<div class="feedback ${result}">
       <div class="verdict">${label}</div>
       ${r.fix && r.fix.trim() !== answer ? `<div class="fb-line"><b>Your sentence, polished</b><div class="model">${esc(r.fix)}</div></div>` : ''}
+      ${r.upgrade && current.kind === 'expression' ? `<div class="fb-line"><b>Your idea, with the lesson expression</b><div class="model">${esc(r.upgrade)}</div></div>` : ''}
       ${result !== 'correct' || current.kind === 'fix' ? modelLine : ''}
       ${r.tip ? `<div class="fb-line"><b>Tip</b>${esc(r.tip)}</div>` : ''}
     </div>`;
-    pirka(result === 'correct' ? 'hop' : 'tilt', esc(r.pirka || label));
+    pirka(result === 'correct' || result === 'good_alt' ? 'hop' : 'tilt', esc(r.pirka || label));
     answered = true;
     $('dCheck').disabled = false;
     $('dCheck').textContent = 'Next';
