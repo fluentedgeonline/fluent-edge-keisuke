@@ -157,6 +157,18 @@
   .foot { text-align: center; color: var(--ink-soft); font-size: 0.8rem; margin-top: 26px; }
   .foot button { background: none; border: 0; color: var(--ink-soft); text-decoration: underline; cursor: pointer; font: inherit; }
 
+  /* Talk to Pirka */
+  .talk-center { text-align: center; padding: 6px 0 2px; }
+  .talk-state { font-family: 'Playfair Display', serif; font-size: 1.25rem; min-height: 1.6em; }
+  .talk-time { color: var(--ink-soft); font-size: 0.92rem; margin: 2px 0 14px; font-variant-numeric: tabular-nums; }
+  .talk-btn { min-width: 210px; padding: 15px 24px; border-radius: 999px; }
+  .btn.stop { background: var(--miss); color: #fff; }
+  .live { width: 14px; height: 14px; border-radius: 50%; background: var(--line); margin: 0 auto 8px; }
+  .live.listening { background: var(--good); } .live.speaking { background: var(--tabby); }
+  .talk-tips { font-size: 0.93rem; color: var(--ink-soft); margin: 0 0 14px 18px; }
+  .talk-tips li { margin-bottom: 4px; }
+  .script p { margin-top: 8px; font-size: 0.93rem; }
+
   /* Access code */
   .overlay { position: fixed; inset: 0; background: rgba(26,26,46,0.55); display: none; align-items: center; justify-content: center; padding: 20px; z-index: 10; }
   .overlay.show { display: flex; }
@@ -170,6 +182,7 @@
     .pirka-box, .pirka { width: 96px; }
     .wrap { padding: 12px 12px 40px; }
     .card { padding: 15px; }
+    .tab { padding: 11px 4px; font-size: 0.88rem; }
   }
   @media (prefers-reduced-motion: reduce) {
     .pirka, .pirka.hop, .pirka.tilt, .pirka.think { animation: none; }
@@ -188,6 +201,7 @@
   <div class="tabs" role="tablist">
     <button class="tab active" data-tab="drill" role="tab">Expression Drill</button>
     <button class="tab" data-tab="spar" role="tab">Rebuttal Sparring</button>
+    <button class="tab" data-tab="talk" id="talkTab" role="tab" hidden>Talk to Pirka</button>
   </div>
 
   <!-- EXPRESSION DRILL -->
@@ -227,6 +241,24 @@
       <textarea id="sAnswer" placeholder="Type your rebuttal here..."></textarea>
       <div class="row"><button class="btn main" id="sSend">Send to Pirka</button></div>
       <div id="sFeedback"></div>
+    </div>
+  </section>
+
+  <!-- TALK TO PIRKA (shown only when the Worker allows this access code) -->
+  <section id="talk" class="panel">
+    <div class="card">
+      <ul class="talk-tips">
+        <li>Choose a conversation or rebuttal practice. Just tell Pirka which.</li>
+        <li>Take your time. Pirka saves corrections for the end.</li>
+        <li>Please keep research and work matters private.</li>
+      </ul>
+      <div class="talk-center">
+        <div class="live" id="tLive"></div>
+        <div class="talk-state" id="tState" aria-live="polite">Ready when you are</div>
+        <div class="talk-time" id="tTime"></div>
+        <button class="btn main talk-btn" id="tBtn">Start talking</button>
+      </div>
+      <div id="tFeedback"></div>
     </div>
   </section>
 
@@ -600,12 +632,169 @@ JSON keys:
 $('sSend').onclick = sendSpar;
 $('sNew').onclick = () => { newClaim(); pirka('', 'A fresh claim for you.'); };
 
+// ── TALK TO PIRKA ───────────────────────────────────────────────────────────
+const talk = { phase: 'idle', conv: null, id: null, lines: [], timer: null, left: 0, max: 0, warned: false };
+function mmss(s) { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+
+async function voiceCall(action, extra, keepalive) {
+  const res = await fetch(PROXY_URL, {
+    method: 'POST', keepalive: !!keepalive,
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ app: APP_ID, access_code: getCode(), action, ...extra }),
+  });
+  const d = await res.json().catch(() => ({}));
+  if (!res.ok) { const e = new Error(d.error || 'voice'); e.code = res.status; throw e; }
+  return d;
+}
+function talkUI(state, live) { $('tState').textContent = state; $('tLive').className = 'live' + (live ? ' ' + live : ''); }
+function talkButton(label, stop, disabled) {
+  $('tBtn').textContent = label; $('tBtn').disabled = !!disabled;
+  $('tBtn').className = 'btn talk-btn ' + (stop ? 'stop' : 'main');
+}
+function showLeft() { $('tTime').textContent = `${Math.floor(talk.left / 60)} minutes left this month`; }
+
+async function checkVoice() {
+  try {
+    const s = await voiceCall('voice_status');
+    $('talkTab').hidden = !s.enabled;
+    if (!s.enabled) return;
+    talk.left = s.seconds_left;
+    if (talk.phase === 'idle') showLeft();
+  } catch (e) { /* no voice tab: the rest of the app works as usual */ }
+}
+function loadVoiceSdk() {
+  if (window.PirkaVoice) return Promise.resolve();
+  return new Promise((ok, bad) => {
+    const s = document.createElement('script');
+    s.src = 'voice-sdk.js?v=1'; s.onload = ok; s.onerror = () => { s.remove(); bad(new Error('sdk')); };
+    document.head.appendChild(s);
+  });
+}
+function lessonNote() {
+  const L = DATA.lessons.find(x => x.code === DATA.latestLesson) || DATA.lessons[DATA.lessons.length - 1];
+  const list = L.expressions.slice(0, 12).map(e => `${e.phrase} (${e.meaning})`).join('; ');
+  return `App note, do not read aloud. Use these expressions from the newest lesson in place of the list in your instructions: ${list}. ` +
+    `Also, this app writes the recap. When the learner wants to stop, do not give a spoken recap or corrections. Say one short, warm goodbye and ask them to press the End button for their written recap.`;
+}
+function talkProblem(text) {
+  talk.phase = 'idle'; talkUI('Ready when you are'); talkButton('Start talking'); showLeft();
+  pirka('tilt', 'Hmm, that didn’t work.');
+  $('tFeedback').innerHTML = `<div class="feedback info">${esc(text)}</div>`;
+}
+
+async function startTalk() {
+  if (!getCode()) { askCode(); return; }
+  talk.phase = 'connecting'; talk.lines = []; talk.warned = false; talk.id = null; talk.conv = null;
+  $('tFeedback').innerHTML = ''; $('tTime').textContent = '';
+  talkUI('Connecting...'); talkButton('Please wait', false, true);
+  try {
+    const mic = await navigator.mediaDevices.getUserMedia({ audio: true });
+    mic.getTracks().forEach(t => t.stop());
+  } catch (e) { talkProblem('Pirka can’t hear you yet. Please allow the microphone for this page, then try again.'); return; }
+  try {
+    await loadVoiceSdk();
+    const s = await voiceCall('voice_start');
+    if (!s.signed_url) { $('talkTab').hidden = true; talkProblem('Voice practice isn’t available for this access code.'); return; }
+    talk.id = s.session_id; talk.max = s.max_seconds;
+    talk.conv = await window.PirkaVoice.start({
+      signedUrl: s.signed_url,
+      connectionType: 'websocket',
+      onMessage: m => { if (m.message) talk.lines.push({ who: m.role === 'user' ? 'You' : 'Pirka', text: m.message }); },
+      onModeChange: ({ mode }) => { if (talk.phase === 'live') talkUI(mode === 'speaking' ? 'Pirka is speaking' : 'Pirka is listening', mode); },
+      onDisconnect: () => { if (talk.phase === 'live') finishTalk(); },
+      onError: () => {},
+    });
+    talk.conv.sendContextualUpdate(lessonNote());
+    talk.phase = 'live';
+    if (!talk.conv.isOpen()) { finishTalk(); return; }
+    const began = Date.now();
+    talkUI('Pirka is listening', 'listening'); talkButton('End and get my recap', true);
+    pirka('', 'I’m all ears.');
+    clearInterval(talk.timer);
+    talk.timer = setInterval(() => {
+      const rest = talk.max - (Date.now() - began) / 1000;
+      $('tTime').textContent = mmss(rest) + ' left';
+      if (rest <= 45 && !talk.warned) {
+        talk.warned = true;
+        try { talk.conv.sendContextualUpdate('App note, do not read aloud. Less than one minute is left. Start wrapping up naturally.'); } catch (e) {}
+      }
+      if (rest <= 0) finishTalk();
+    }, 500);
+  } catch (e) {
+    if (talk.conv) { try { await talk.conv.endSession(); } catch (x) {} }
+    if (talk.id) voiceCall('voice_end', { session_id: talk.id }).catch(() => {});
+    if (e.message === 'bad_code') { talkProblem('Please enter your access code again.'); askCode(); }
+    else if (e.message === 'voice_limit') talkProblem('You’ve used all your talking time for this month. It starts again next month.');
+    else if (e.message === 'voice_not_ready') talkProblem('Pirka’s voice isn’t switched on yet. (Mark: the voice key is missing.)');
+    else if (e.message === 'voice_service') talkProblem('The voice service didn’t answer. Please try again later.');
+    else talkProblem('I couldn’t connect. Please check your internet and try again.');
+  }
+}
+
+async function finishTalk() {
+  if (talk.phase !== 'live') return;
+  talk.phase = 'ending'; clearInterval(talk.timer);
+  talkUI('Writing your recap...'); talkButton('Please wait', false, true); $('tTime').textContent = '';
+  try { await talk.conv.endSession(); } catch (e) {}
+  try { await voiceCall('voice_end', { session_id: talk.id }); } catch (e) {}
+  const lines = talk.lines.slice();
+  if (!lines.some(l => l.who === 'You')) {
+    talk.phase = 'idle'; talkUI('Ready when you are'); talkButton('Start talking'); showLeft();
+    $('tFeedback').innerHTML = '<div class="feedback info">The call ended before I heard you. If you did speak, please check your microphone and try again.</div>';
+    checkVoice(); return;
+  }
+  thinking();
+  await writeRecap(lines);
+  talk.phase = 'idle'; talkUI('Ready when you are'); talkButton('Talk again'); showLeft();
+  checkVoice();
+}
+
+async function writeRecap(lines) {
+  const L = DATA.lessons.find(x => x.code === DATA.latestLesson) || DATA.lessons[DATA.lessons.length - 1];
+  const system = PIRKA_VOICE + `
+Task: Write a short recap of a spoken practice call. You get an automatic transcript. Check every line marked "Keisuke", from the first to the last.
+Corrections: up to 3, the clearest and most useful grammar or word mistakes. "said" must copy his exact words from the transcript. Only real mistakes: never list a natural sentence, a style choice, an unfinished sentence, a filler, a repeated word, or anything that could be the transcript mishearing him (a strange or unrelated word). If there are none, use an empty list. Never invent one.
+Expression: choose 1 from the lesson list for next time, ideally one he did not use, with a natural example sentence on an everyday topic.
+JSON: {"comment": "one warm, honest sentence about how the talk went", "corrections": [{"said": "", "better": "", "why": "under 12 words"}], "expression": {"phrase": "", "example": ""}}`;
+  const user = `Lesson expressions:\n${L.expressions.map(e => `${e.phrase}: ${e.meaning}`).join('\n')}\n\nTranscript:\n${lines.map(l => (l.who === 'You' ? 'Keisuke' : 'Pirka') + ': ' + l.text).join('\n').slice(-16000)}`;
+  const script = `<details class="moves script" style="margin-top:12px;"><summary>Read the conversation</summary>${lines.map(l => `<p><b>${l.who}:</b> ${esc(l.text)}</p>`).join('')}</details>`;
+  let r;
+  try { r = await askClaude(system, user, 900); }
+  catch (e) {
+    pirka('tilt', 'Good talk! I couldn’t write the recap, though.');
+    $('tFeedback').innerHTML = '<div class="feedback info">The recap didn’t arrive. <button class="btn soft" id="tRetry" style="margin-top:8px;">Try the recap again</button></div>' + script;
+    $('tRetry').onclick = async () => { $('tRetry').disabled = true; thinking(); await writeRecap(lines); };
+    return;
+  }
+  // Safety check: only show corrections of words he really said
+  const plain = s => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const mine = plain(lines.filter(l => l.who === 'You').map(l => l.text).join(' '));
+  const fixes = (Array.isArray(r.corrections) ? r.corrections : [])
+    .filter(c => c && c.better && plain(c.said) && mine.includes(plain(c.said)) && plain(c.said) !== plain(c.better)).slice(0, 3);
+  const x = r.expression || {};
+  $('tFeedback').innerHTML = `<div class="feedback correct"><div class="verdict">Your recap</div>${esc(r.comment || '')}
+    ${fixes.length ? fixes.map(c => `<div class="fb-line"><b>You said</b><div class="model">${esc(c.said)}</div><b style="margin-top:6px;">Better</b><div class="model">${esc(c.better)}</div>${c.why ? `<div class="stats" style="margin-top:3px;">${esc(c.why)}</div>` : ''}</div>`).join('')
+      : '<div class="fb-line">No clear mistakes this time. Nice work.</div>'}
+    ${x.phrase ? `<div class="fb-line"><b>Try next time</b><div class="model"><strong>${esc(x.phrase)}</strong><br>${esc(x.example || '')}</div></div>` : ''}
+  </div>` + script;
+  pirka('hop', 'Good talk! Here’s your recap.');
+}
+$('tBtn').onclick = () => { if (talk.phase === 'idle') startTalk(); else if (talk.phase === 'live') finishTalk(); };
+window.addEventListener('pagehide', () => {
+  if (talk.phase === 'live' && talk.id) {
+    voiceCall('voice_end', { session_id: talk.id }, true).catch(() => {});
+    try { talk.conv.endSession(); } catch (e) {}
+  }
+});
+
 // ── TABS, RESET, START ──────────────────────────────────────────────────────
 document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
   document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x === t));
   document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === t.dataset.tab));
   pirka('', t.dataset.tab === 'spar'
     ? 'Sparring time! I’ll make a claim. You answer the other side.'
+    : t.dataset.tab === 'talk'
+    ? 'Let’s talk! Press the button when you’re ready.'
     : 'Back to expressions. Let’s go.');
 });
 $('resetBtn').onclick = () => {
@@ -631,6 +820,7 @@ async function start() {
   pirka('', pick(GREETINGS));
   renderItem();
   newClaim();
+  checkVoice();
 }
 start();
 </script>
