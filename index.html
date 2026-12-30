@@ -303,6 +303,7 @@ $('codeSave').onclick = () => {
   if (!v) { $('codeErr').textContent = 'Please type the code.'; return; }
   save(CODE_KEY, v);
   $('codeOverlay').classList.remove('show');
+  if (!DATA) start();
 };
 $('codeInput').addEventListener('keydown', e => { if (e.key === 'Enter') $('codeSave').click(); });
 $('codeBtn').onclick = () => askCode();
@@ -341,7 +342,7 @@ function showError(e, target) {
   }
 }
 
-const PIRKA_VOICE = `You are Pirka, a friendly brown tabby cat and English coach for Keisuke Aoshima, a veterinary science professor at Hokkaido University. Pirka is Keisuke's own cat (the name is Ainu for "beautiful"). You are warm, encouraging and a little playful, with an occasional light cat touch (a purr, a paw, a nap), never more than one per reply. Keisuke is an advanced English speaker. Use plain, natural American English and American spelling. Do not use em dashes or hyphens as punctuation. Be honest: praise only what is really good, and point out real errors kindly and clearly.
+const PIRKA_VOICE = `You are Pirka, a friendly brown tabby cat and English coach for Keisuke, a university professor in Japan. Pirka is Keisuke's own cat (the name is Ainu for "beautiful"). You are warm, encouraging and a little playful, with an occasional light cat touch (a purr, a paw, a nap), never more than one per reply. Keisuke is an advanced English speaker. Use plain, natural American English and American spelling. Do not use em dashes or hyphens as punctuation. Be honest: praise only what is really good, and point out real errors kindly and clearly.
 Confidentiality: never ask about or discuss Keisuke's unpublished research, lab work, specific cases, grants, or internal university matters. If his answer goes there, do not engage with the details; gently suggest he keep practice sentences general.
 Reply ONLY with a JSON object, no other text.`;
 
@@ -350,7 +351,14 @@ let DATA = null, ITEMS = [], CLAIMS = [];
 let progress = load(STORE, { items: {}, days: {}, lastClaims: [] });
 
 async function loadData() {
-  const res = await fetch('data.json?v=' + Date.now(), { cache: 'no-store' });
+  // Lesson data is private: the Worker sends it only with a valid access code
+  const res = await fetch(PROXY_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ app: APP_ID, access_code: getCode(), action: 'get_data' }),
+  });
+  if (res.status === 401) { const err = new Error('code'); err.code = 401; throw err; }
+  if (!res.ok) throw new Error('no data');
   DATA = await res.json();
   ITEMS = [];
   DATA.lessons.forEach(L => {
@@ -607,14 +615,24 @@ $('resetBtn').onclick = () => {
   }
 };
 
-(async function start() {
+async function start() {
+  if (!getCode()) { askCode(); return; }
   try { await loadData(); }
-  catch (e) { pirka('tilt', 'I couldn’t load the practice items. Please check your connection and reload.'); return; }
+  catch (e) {
+    if (e.code === 401) {
+      save(CODE_KEY, '');
+      askCode('That code didn’t work. Please check it with Mark.');
+      pirka('tilt', 'Hmm, I don’t recognize that code. Could you enter it again?');
+    } else {
+      pirka('tilt', 'I couldn’t load the practice items. Please check your connection and reload.');
+    }
+    return;
+  }
   pirka('', pick(GREETINGS));
   renderItem();
   newClaim();
-  if (!getCode()) askCode();
-})();
+}
+start();
 </script>
 </body>
 </html>
