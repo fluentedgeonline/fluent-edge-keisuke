@@ -754,8 +754,9 @@ async function writeRecap(lines) {
   const system = PIRKA_VOICE + `
 Task: Write a short recap of a spoken practice call. You get an automatic transcript. Check every line marked "Keisuke", from the first to the last.
 Corrections: up to 3, the clearest and most useful grammar or word mistakes. "said" must copy his exact words from the transcript. Only real mistakes: never list a natural sentence, a style choice, an unfinished sentence, a filler, a repeated word, or anything that could be the transcript mishearing him (a strange or unrelated word). If there are none, use an empty list. Never invent one.
-Expression: choose 1 from the lesson list for next time, ideally one he did not use, with a natural example sentence on an everyday topic.
-JSON: {"comment": "one warm, honest sentence about how the talk went", "corrections": [{"said": "", "better": "", "why": "under 12 words"}], "expression": {"phrase": "", "example": ""}}`;
+Mode: first decide what kind of call it was. It is "rebuttal" only if Pirka stated an opinion and he argued against it. Otherwise it is "conversation".
+Expression: choose 1 from the lesson list for next time, ideally one he did not use. If the mode is "conversation", choose an idiom or useful word that fits friendly everyday talk, and never a phrase for arguing, disagreeing, answering a challenge or defending a position. If the mode is "rebuttal", choose a phrase for making or answering an argument. The example must be one natural sentence he could really say in that kind of call, close to a topic from this call if it fits, and it must contain the expression itself.
+JSON: {"mode": "conversation|rebuttal", "comment": "one warm, honest sentence about how the talk went", "corrections": [{"said": "", "better": "", "why": "under 12 words"}], "expression": {"phrase": "", "example": ""}}`;
   const user = `Lesson expressions:\n${L.expressions.map(e => `${e.phrase}: ${e.meaning}`).join('\n')}\n\nTranscript:\n${lines.map(l => (l.who === 'You' ? 'Keisuke' : 'Pirka') + ': ' + l.text).join('\n').slice(-16000)}`;
   const script = `<details class="moves script" style="margin-top:12px;"><summary>Read the conversation</summary>${lines.map(l => `<p><b>${l.who}:</b> ${esc(l.text)}</p>`).join('')}</details>`;
   let r;
